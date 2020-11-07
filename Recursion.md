@@ -35,3 +35,29 @@ bool checkPalindrome(int *arr, int size, int start = 0, int end = 0){
     return checkPalindrome(arr, size, start + 1, end - 1 );
 }
 ```
+
+### 3. Forward and Reverse Propagation (Very useful)
+``` c++
+void forward(int *arr){
+   if (arr[0] == '\0')
+       return ;
+
+   // Do something here 
+   cout << arr[0] << endl;
+   
+   forward(arr+1); // next step
+   return; // not required just being explicit
+} 
+```
+
+``` c++
+void backward(int *arr){
+   if (arr[0] == '\0')
+       return ;
+   
+   backward(arr+1); // next step
+
+   // Do something here 
+   cout << arr[0] << endl;
+   return; // not required just being explicit
+} ```
