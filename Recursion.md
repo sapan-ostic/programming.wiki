@@ -22,7 +22,7 @@ int main(){
 }
 ```
 
-### Check if array is polindrome 
+### 2. Check if array is polindrome 
 ``` c++ 
 bool checkPalindrome(int *arr, int size, int start = 0, int end = 0){
     if (end == 0)
