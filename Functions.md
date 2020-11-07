@@ -73,8 +73,8 @@ int function(){
    }
    cout << local_var_2 << endl; // 20
    
-   int static_var = 100; // holds its value in scope
-
+   int static_var = 100; // holds its value in scope, not reinitialized
+   static_var = 2*static_var; // 200 on first visit, 400 on second visit 
 }
 ```
 
