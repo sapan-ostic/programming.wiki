@@ -1,6 +1,6 @@
 ## Examples 
 
-### 1) Factorial
+### 1. Factorial
 ```c++
 #include<iostream>
 using namespace std;
