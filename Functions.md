@@ -50,5 +50,31 @@ use: function(arr)
 ```c++
 Definition: void function(int *arr)
 use: function(arr)
+```
 
+### 4. Scope
+global variable: accessible everywhere.
+local variable: accessible only within scope.
+static variable: Holds its value in the scope  
+```c++
+int global_var = 10; 
+
+int function(){
+   cout << global_var << endl; // 10
+   
+   int local_var_1 = 10;
+   int local_var_2 = 20;
+   
+   {
+       cout << local_var_1 << endl; // 10
+       
+       local_var_2 = 25;
+       cout << local_var_2 << endl; // 25
+   }
+   cout << local_var_2 << endl; // 20
+   
+   int static_var = 100; // holds its value in scope
+
+}
+```
 
