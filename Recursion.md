@@ -87,3 +87,24 @@ ac
 ab
 abc
 ```
+
+### 5. Substring in String
+```c++
+bool isPresent(string mainString, string subString, bool continuous = 0){
+   if (substring[0]=='\0' && continuous ==1)
+      return 1;
+   if (mainString[0] == '\0')
+      return 0;
+   
+   bool check_ = 0;
+   if (mainString[0] == substring[0]){
+      continuous = 1;
+      check_ = isPresent(mainString.substr(1), mainString.substr(1))
+   }
+   else{
+      continuous = 0;
+      check_ = isPresent(mainString.substr(1), mainString)
+   } 
+   return check_;
+}
+```
