@@ -60,4 +60,29 @@ void backward(int *arr){
    // Do something here 
    cout << arr[0] << endl;
    return; // not required just being explicit
-} ```
+}
+```
+
+### 4. Print All subsequences of String
+``` c++
+void printAllSubsequences(string seq, string output){
+    if (seq.length() == 0){
+        cout << output << endl;
+        return;
+    }
+    printAllSubsequences(seq.substr(1), output);  // (bc, _)  => (c,_), (c,b) => (_), (c), (b), (bc)
+    printAllSubsequences(seq.substr(1), output + seq[0]);  // (bc, a) => (c,a), (c,ab) => (a), (ac), (ab), (abc)
+}
+```
+```
+Input: abc
+Output:
+
+c
+b
+bc
+a
+ac
+ab
+abc
+```
