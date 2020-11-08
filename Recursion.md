@@ -71,7 +71,8 @@ void printAllSubsequences(string seq, string output){
         return;
     }
     printAllSubsequences(seq.substr(1), output);  // (bc, _)  => (c,_), (c,b) => (_), (c), (b), (bc)
-    printAllSubsequences(seq.substr(1), output + seq[0]);  // (bc, a) => (c,a), (c,ab) => (a), (ac), (ab), (abc)
+    printAllSubsequences(seq.substr(1), output + seq[0]);  // (bc, a) => (c,a), (c,ab) 
+    // => (a), (ac), (ab), (abc)
 }
 ```
 ```
