@@ -1,4 +1,4 @@
-# Strings
+## C style Strings
 Reference: [const char* | char[ ] | std::string ](https://www.geeksforgeeks.org/char-vs-stdstring-vs-char-c/)
 
 ### Using C-style strings
