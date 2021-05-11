@@ -1,5 +1,5 @@
-*  [Home](https://github.com/sapan-ostic/programming/wiki)
-*  [Functions](https://github.com/sapan-ostic/programming/wiki/Functions)
+1.  [Home](https://github.com/sapan-ostic/programming/wiki)
+2.  [Functions](https://github.com/sapan-ostic/programming/wiki/Functions)
 *  [Maps](https://github.com/sapan-ostic/programming/wiki/Functions)
 *  [Recursion](https://github.com/sapan-ostic/programming/wiki/Functions)
 *  [Smart Pointers](https://github.com/sapan-ostic/programming/wiki/Functions)
