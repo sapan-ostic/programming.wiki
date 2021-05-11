@@ -1,0 +1,8 @@
+*  [Home](https://github.com/sapan-ostic/C_tutorials/wiki)
+*  [Basics](https://github.com/sapan-ostic/C_tutorials/wiki/Basics)
+   *  [Introduction](https://github.com/sapan-ostic/C_tutorials/wiki/Basics:-Introduction)
+   *  [Constants Variables](https://github.com/sapan-ostic/C_tutorials/wiki/Basics:-Constants-Variables) 
+   *  [Write To Console](https://github.com/sapan-ostic/C_tutorials/wiki/Basics:-Write-to-the-console)
+   *  [Data Types](https://github.com/sapan-ostic/C_tutorials/wiki/Basics:-Data-Types)
+   *  [Format Output](https://github.com/sapan-ostic/C_tutorials/wiki/Basics:-Format-Output)
+   *  [File IO](https://github.com/sapan-ostic/C_tutorials/wiki/Basics:-File-IO)
