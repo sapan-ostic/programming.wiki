@@ -1,5 +1,5 @@
 # Strings
-Reference: [char* | std::string | char[ ]   ](https://www.geeksforgeeks.org/char-vs-stdstring-vs-char-c/)
+Reference: [const char* | char[ ] | std::string ](https://www.geeksforgeeks.org/char-vs-stdstring-vs-char-c/)
 
 ### Using C-style strings
 1. Sequence of char
