@@ -8,7 +8,7 @@ Reference: [char* | std::string | char[ ]   ](https://www.geeksforgeeks.org/char
 4. Library: `#include <cctype> // contains functions isalpha(c), isalnum(c), isdigit(c), tolower(c), toupper(c) ...` 
 5. Definition
    ``` c
-   const char* str = "Hello World"; // C-string literals are const arrays of char, cannot be modified  
+   const char* str = "Hello World"; // RHS is a C-string literals, const arrays of char and cannot be modified  
    cout << str << endl;  // Hello World 
    cout << str[0] << endl;  // H
    ```
