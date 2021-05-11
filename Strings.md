@@ -18,8 +18,7 @@ Reference: [const char* | char[ ] | std::string ](https://www.geeksforgeeks.org/
    ```C
    char str[] {"Paris"}; // modifiable 
    // str[0] = "p"; // Error: as RHS is const char* and LHS is char
-   const char* tmp = "p"; 
-   str[0] = tmp[0]; // size of tmp is 2: [p, /0]
+   str[0] = 'p';
    cout << str << endl; //paris  
    ``` 
 
