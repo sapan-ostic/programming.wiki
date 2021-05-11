@@ -21,6 +21,14 @@ Reference: [const char* | char[ ] | std::string ](https://www.geeksforgeeks.org/
    str[0] = 'p';
    cout << str << endl; //paris  
    ``` 
+6. Operations: Many operations can be performed on C-style strings using `#include <cstring>`
+   `char[80] str; // uninitialized string`
+   1. Copy: `strcpy(str, "Hello "); // Hello `
+   2. Length: `strlen(str); // 6`
+   3. Concatenate: `strcat(str, "there"); // Hello there`  
+   4. Compare: `strcmp(str, "Another"); // -1`
+   5. Search: 
+   
 
 ### String definitions:
 ``` c++
