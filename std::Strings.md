@@ -19,6 +19,18 @@ string s4 {"Paneer", 3}; // Pan
 string s5 {s3, 0, 2}; // Pa
 string s6(3, 'X'); // XXX
 ```
+
+### Concatenations
+```C++
+string fname {"George"};
+string lname {"Washington"};
+string name;
+name = fname + lname;
+cout << name << endl; // George Washington
+name = "George" + "Washington" // Illegal
+```
+Note: `+` operator doesn't work with C-style strings. 
+
 ``` c++
 // std::string creates object from basic_string class.
 // Do not include cstring or string.h as it implements const char* types.
