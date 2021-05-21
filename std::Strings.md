@@ -44,11 +44,3 @@ cout << s1.find("XX") // 18446744073709551615, string::npos
 3. Erase : `string.erase(start_idx, length)`
 4. Clear : `string.clear()`
 5. Length: `string.length()`, **not in C style string** 
-
-``` c++
-// std::string creates object from basic_string class.
-// Do not include cstring or string.h as it implements const char* types.
-// Best definition
-std::string str = "Hello World";
-cout << str << endl;  // Hello World 
-```
