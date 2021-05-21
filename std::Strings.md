@@ -31,6 +31,15 @@ name = "George" + "Washington" // Illegal
 ```
 Note: `+` operator doesn't work with C-style strings. 
 
+### Useful functions
+1. Substring: `string.substr(start, length)`
+2. Find: `string.find(search_string)` , return the starting index of the substring.
+```C++ 
+sting s1 {"This is a test"};
+cout << s1.find("This"); // 0
+cout << s1.find("is"); // 2 
+```
+ 
 ``` c++
 // std::string creates object from basic_string class.
 // Do not include cstring or string.h as it implements const char* types.
