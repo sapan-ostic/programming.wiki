@@ -1,6 +1,6 @@
 ### String definitions:
 * std::string is class in STL
-* #include<string>
+* `#include<string>`
 * contiguous in memory
 * dynamic size
 * work with input and output streams
@@ -44,3 +44,13 @@ cout << s1.find("XX") // 18446744073709551615, string::npos
 3. Erase : `string.erase(start_idx, length)`
 4. Clear : `string.clear()`
 5. Length: `string.length()`, **not in C style string** 
+
+### Get all substrings in given string `s`
+```C++
+for(int i{1}; i<s.size(); i++){ // length of substring
+   for(int j{0}; j<i; j++){ // starting idx
+      std::string subString = s.substr(j,i);
+      cout << subString << endl;
+   } 
+}
+```
