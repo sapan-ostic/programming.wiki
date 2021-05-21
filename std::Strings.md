@@ -48,7 +48,7 @@ cout << s1.find("XX") // 18446744073709551615, string::npos
 ### Get all substrings in given string `s`
 ```C++
 for(int i{1}; i<s.size(); i++){ // length of substring
-   for(int j{0}; j<i; j++){ // starting idx
+   for(int j{0}; j<s.size()-i+1; j++){ // starting idx
       std::string subString = s.substr(j,i);
       cout << subString << endl;
    } 
