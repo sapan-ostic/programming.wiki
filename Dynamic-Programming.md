@@ -22,3 +22,5 @@ long fib2(long n, long *arr){
     return output;    
 }
 ``` 
+
+### Minimum steps to 1
