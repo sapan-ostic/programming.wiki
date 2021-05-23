@@ -8,7 +8,7 @@ int fib(int n){
    return fib(n-1)+fib(n-2);
 }
 
-//Dynammic Programming: time complexity O(2^n)
+//Dynammic Programming: time complexity O(n)
 long fib2(long n, long *arr){
     if(n==0 || n==1){
         arr[0] = 1;
