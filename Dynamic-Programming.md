@@ -1,6 +1,6 @@
 ### Fibonacci 
 
-```
+```C++
 // Recursion: time complexity O(2^n)
 int fib(int n){
    if(n==0 || n==1)
