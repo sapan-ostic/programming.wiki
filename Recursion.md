@@ -21,6 +21,7 @@ int main(){
     return 0;
 }
 ```
+**Note: The time complexity here is O(2^n).**
 
 ### 2. Check if array is polindrome 
 ``` c++ 
