@@ -29,20 +29,22 @@ int main(){
 
 ### Notes:
 1. The template is created only when it is called. E.g. AddOne has error but the code compiles fine as the template isn't actually created as it is never used. This depends on the compiler, Clang might give an error.
+2. Templates are fragile and difficult to debug. We dont know what code is the compiler creating. Its recommended to use templates for logging purpose. 
 
 ### Template for a class
 ```C++
-template<int N>
+template<typename T, int N>
 class Array{
    private:
-       int array[N];
+       T array[N];
    public:
        int getSize() const {return N;}
 };
 
 int main(){
-   Array<5> a;
+   Array<string, 5> a; // An array of string of 
    cout << a.getSize() << endl; // 5
 }
 ```
-Here we use template to create a array of size N. Very useful when we want to define an array during the runtime.  
+Here we use template to create a array of size N. Very useful when we want to define an array during the runtime.
+
