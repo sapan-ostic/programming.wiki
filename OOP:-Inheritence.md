@@ -29,3 +29,22 @@ Access specifiers can be: `public, private(default) or protected`
 4. Access Specifiers
    1. `public`: 'is-a' relationship 
 
+### Access methods
+Base attributes are ...
+
+1. Class
+   1. public: accessible outside class
+   2. protected: public in heritance, private otherwise
+   3. private: accessible only within class
+2. public inheritance
+   1. public: accessible in/outside derived class
+   2. protected: public in derived, private otherwise
+   3. private: not accessible in derived class
+3. protected inheritance
+   1. public: accessible within the derived/hierarchical classes
+   2. protected: accessible within the derived/hierarchical classes
+   3. private: not accessible
+3. private inheritance
+   1. public: accessible only inside the derived class
+   2. protected: accessible only inside the derived class
+   3. private: not accessible
