@@ -25,4 +25,7 @@ Access specifiers can be: `public, private(default) or protected`
       d_vect.push_back(Base b1);
       ```
 2. Generalization reduces code, specialization adds unique features. 
-3. Inheritance or Class Hierarchies
+3. Provide Inheritance or Class Hierarchies
+4. Access Specifiers
+   1. `public`: 'is-a' relationship 
+
