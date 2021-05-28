@@ -13,7 +13,7 @@ class Derived: access-specifier Base{ // child, sub class
    int d2;
 }
 ```
-Access specifiers can be: `public, private or protected`
+Access specifiers can be: `public, private(default) or protected`
 
 ### Notes
 1. Inheritance has "is-a relationship". i.e. **derived class _is a_ base class.**, circle is a shape, savings acct is an account.
