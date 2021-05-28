@@ -44,7 +44,7 @@ Base attributes are ...
    1. public: accessible within the derived/hierarchical classes
    2. protected: accessible within the derived/hierarchical classes
    3. private: not accessible
-3. private inheritance
+4. private inheritance
    1. public: accessible only inside the derived class
    2. protected: accessible only inside the derived class
    3. private: not accessible
