@@ -13,3 +13,14 @@ class Derived:public Base{ // child, sub class
    int d2;
 }
 ```
+
+### Notes
+1. Inheritence has "is-a relationship". i.e. **derived class _is a_ base class.**
+   1. Public Inheritence
+   2. Derived class object can be used wherever base class is used.
+      ```C++
+      std::vector<Derived> d {d1};
+      d.push_back(Base b1);
+      ```
+
+  
