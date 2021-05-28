@@ -8,11 +8,12 @@ class Base{ //or parent, super class
 }
 
 // Inheritance
-class Derived:public Base{ // child, sub class
+class Derived: access-specifier Base{ // child, sub class
    int d1;
    int d2;
 }
 ```
+Access specifiers can be: `public, private or protected`
 
 ### Notes
 1. Inheritance has "is-a relationship". i.e. **derived class _is a_ base class.**, circle is a shape, savings acct is an account.
