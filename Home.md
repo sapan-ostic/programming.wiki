@@ -9,10 +9,9 @@
     2.  [C++ Strings](https://github.com/sapan-ostic/programming/wiki/std::Strings)
 8. [OOP]()
    1. [Inheritance](https://github.com/sapan-ostic/programming/wiki/OOP:-Inheritence)
-   2. [Inheritance Vs Composition]()
+   2. [Inheritance Vs Composition](https://github.com/sapan-ostic/programming/wiki/OOP:-Inheritance-vs-Composition)
 9. [STL](https://github.com/sapan-ostic/programming/wiki/STL)
    1. [Maps](https://github.com/sapan-ostic/programming/wiki/Maps-(Associative-Containers))
-   2. 
 
 ### Algorithms
 1. [Dynamic Programming](https://github.com/sapan-ostic/programming/wiki/Dynamic-Programming)
