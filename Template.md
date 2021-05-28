@@ -37,7 +37,7 @@ class Array{
    private:
        int array[N];
    public:
-       int getSize() const {return 5;}
+       int getSize() const {return N;}
 };
 
 int main(){
