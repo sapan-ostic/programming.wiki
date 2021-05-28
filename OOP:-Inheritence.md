@@ -7,7 +7,7 @@ class Base{ //or parent, super class
    int p3;
 }
 
-// Inheritence
+// Inheritance
 class Derived:public Base{ // child, sub class
    int d1;
    int d2;
@@ -15,12 +15,18 @@ class Derived:public Base{ // child, sub class
 ```
 
 ### Notes
-1. Inheritence has "is-a relationship". i.e. **derived class _is a_ base class.**
-   1. Public Inheritence
+1. Inheritance has "is-a relationship". i.e. **derived class _is a_ base class.**, circle is a shape, savings acct is an account.
+   1. Public Inheritance
    2. Derived class object can be used wherever base class is used.
       ```C++
-      std::vector<Derived> d {d1};
-      d.push_back(Base b1);
+      Derived d1;
+      std::vector<Derived> d_vect {d1};
+      d_vect.push_back(Base b1);
       ```
+2. Generalization reduces code, specialization adds unique features. 
+3. Inheritance or Class Hierarchies
 
-  
+### Inheritance Vs Composition
+1. Inheritance: "is-a", Composition: "has-a"
+   1. Employee 'is-a' Person 
+   2.   
