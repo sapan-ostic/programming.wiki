@@ -6,21 +6,21 @@
 
 ### Declaring Classes and Objects
 ```C++
-Class Class_Name{
+Class Account{
    // attributes
-   int a1;
-   std::string s1;
+   int balance;
+   std::string name;
    
    // methods
-   void printHello(){
-       std::cout << "Hello" << std::endl;
+   void print_balance(){
+       std::cout << "balance: "<< balance << std::endl;
    }
 
    // method prototype
-   void printWorld();
+   void printName();
 };
 
-Class_Name::printWorld(){
-    std::cout << "World" << std::endl;
+Class_Name::printName(){
+    std::cout << "account holder name: " << name << std::endl;
 }
 ```
