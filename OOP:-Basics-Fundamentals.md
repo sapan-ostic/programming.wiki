@@ -20,7 +20,13 @@ Class Account{
    void printName();
 };
 
-Class_Name::printName(){
+Account::printName(){
     std::cout << "account holder name: " << name << std::endl;
 }
+
+// Creating class object
+Account sbi_account;
+
+// on heap
+Account *hdfc_account = new Account(); 
 ```
