@@ -58,3 +58,14 @@ hdfc->print_balance(); // 100
 1. public: accessible everywhere
 2. private: only available to class **(default)**
 3. protected: similar to private (more in inheritance)
+
+### Header Files for Classes
+To avoid duplicate include guards of class header files using:
+```C++ 
+#ifdef _ACCOUNT_H_
+#define _ACCOUNT_H_
+
+// Class Account
+
+# endif // _ACCOUNT_H_
+```
