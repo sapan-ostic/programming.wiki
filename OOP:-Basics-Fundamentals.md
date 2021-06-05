@@ -29,4 +29,5 @@ Account sbi_account;
 
 // on heap
 Account *hdfc_account = new Account(); 
+delete hdfc_account;
 ```
