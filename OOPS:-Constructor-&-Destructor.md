@@ -24,3 +24,17 @@ Account::Account():
 }
 ```
 
+### Constructor delegation
+Use most versatile constructor to create other constructors.
+```C++
+Account::Account(double bal_val, std::string name_val):
+    name{name_val},
+    balance(bal_val){
+}
+Account::Account(double bal_val):
+    Account{bal_val, ""}{
+}
+Account::Account(std::string name_val):
+    Account{0, name_val}{
+}
+```
