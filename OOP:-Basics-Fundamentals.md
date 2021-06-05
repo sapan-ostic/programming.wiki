@@ -31,7 +31,9 @@ Account::printName(){
 
 Account::CheckSSN(double& ssn_){
    if(ssn_==ssn)
-      std::cout << "account holder name: " << name << std::endl;
+      std::cout << "identity verified" << std::endl;
+   else
+      std::cout << "identity not valid" << std::endl;
 }
 
 // Creating class object
