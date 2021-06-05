@@ -34,4 +34,9 @@ delete hdfc_account;
 
 ### Accessing members
 1. dot operator: `object.member;`
-2. `->` operator: `objptr->member`
+2. `->` operator: `objptr->member` or `(*objptr).member` (dereferencing)
+```
+sbi.balance = 100;
+hdfc->balance = 100;
+(*hdfc).name = "Pradeep";
+```
