@@ -40,4 +40,5 @@ delete hdfc;
 sbi.balance = 100;
 hdfc->balance = 100;
 (*hdfc).name = "Pradeep";
+hdfc->print_balance(); // 100
 ```
