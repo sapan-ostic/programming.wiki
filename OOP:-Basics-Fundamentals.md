@@ -25,11 +25,11 @@ Account::printName(){
 }
 
 // Creating class object
-Account sbi_account;
+Account sbi;
 
 // on heap
-Account *hdfc_account = new Account(); 
-delete hdfc_account;
+Account *hdfc = new Account(); 
+delete hdfc;
 ```
 
 ### Accessing members
