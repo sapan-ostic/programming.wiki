@@ -7,6 +7,7 @@
 ### Declaring Classes and Objects
 ```C++
 Class Account{
+public:
    // attributes
    int balance;
    std::string name;
