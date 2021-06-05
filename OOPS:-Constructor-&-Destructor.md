@@ -17,8 +17,8 @@ Account::Account(){
 ### Constructor Initialization list
 ```C++
 Account::Account():
-   balance{100},
-   name{"hdfc"}
+    balance{100},
+    name{"hdfc"}
 {
   // do something here 
 }
