@@ -7,6 +7,9 @@
 ### Declaring Classes and Objects
 ```C++
 Class Account{
+   // private members
+   double ssn; 
+
 public:
    // attributes
    int balance;
@@ -19,10 +22,16 @@ public:
 
    // method prototype
    void printName();
+   void CheckSSN(double& ssn_);
 };
 
 Account::printName(){
     std::cout << "account holder name: " << name << std::endl;
+}
+
+Account::CheckSSN(double& ssn_){
+   if(ssn_==ssn)
+      std::cout << "account holder name: " << name << std::endl;
 }
 
 // Creating class object
