@@ -31,3 +31,7 @@ Account sbi_account;
 Account *hdfc_account = new Account(); 
 delete hdfc_account;
 ```
+
+### Accessing members
+1. dot operator: `object.member;`
+2. `->` operator: `objptr->member`
