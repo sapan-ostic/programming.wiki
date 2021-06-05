@@ -42,3 +42,8 @@ hdfc->balance = 100;
 (*hdfc).name = "Pradeep";
 hdfc->print_balance(); // 100
 ```
+
+### Access modifiers
+1. public: accessible everywhere
+2. private: only available to class **(default)**
+3. protected: similar to private (more in inheritance)
