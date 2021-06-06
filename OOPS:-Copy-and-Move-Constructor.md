@@ -1,0 +1,34 @@
+### Notes:
+1. Copy of the object is made and done by C++ in-built copy-constructors:
+   1. Passed by value
+   ```C++
+   diplay_account(Account a){
+   // a is a copy of sbi
+   // use p 
+   // destructor for p here
+   }
+   Account sbi;
+   display_account(sbi);
+   ```
+   2. Return
+   ```C++
+   Account create_fd_account(){
+   Account fd(0, "FD");
+   return fd;  // copy of fd is returned and destructed 
+   }
+   ```
+2. User defined Copy constructor
+```C++
+Account::Account(const Account &source); // pass by reference 
+```
+
+3. For pointer data members, pointer will be copied and not the data it pointing to. 
+
+### Shallow Vs Deep Copy
+1. Shallow Copy
+```
+Account::Account(const Account &source)
+    :name{source.name},
+     balance{source.balance}{
+}
+```
