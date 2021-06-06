@@ -38,3 +38,10 @@ Account::Account(std::string name_val):
     Account{0, name_val}{
 }
 ```
+
+### Default parameters
+Most simple method is to define constructor with default arguments.
+```C++
+Account::Account(std::string name="None", double balance=0);
+```
+**Note: Use default arguments in method prototype only.**
