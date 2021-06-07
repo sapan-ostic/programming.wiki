@@ -26,7 +26,7 @@ Account::Account(const Account &source); // pass by reference
 
 ### Shallow Vs Deep Copy
 1. Shallow Copy
-```
+```C++
 Account::Account(const Account &source)
     :name{source.name},
      balance{source.balance}{
