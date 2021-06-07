@@ -31,4 +31,9 @@ Account::Account(const Account &source)
     :name{source.name},
      balance{source.balance}{
 }
+// OR using delegation
+Account::Account(const Account &source)
+    :Account{source.name, source.balance}{
+}
+
 ```
