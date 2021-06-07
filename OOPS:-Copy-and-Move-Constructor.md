@@ -49,6 +49,19 @@ Shallow::Shallow(int d){
    data = new int; // allocate storage
    *data = d; // assign value 
 }
+
+Shallow::Shallow(const Shallow &source):
+   data{source.data}{
+   std::cout << "Copy constructor-shallow is called" << std::end;
+}
+
+Shallow::~Shallow(){
+   delete data; // clear heap memory
+   std:: cout << "Destructor is called" << std::endl;
+}
 ```
+** Problem: both data and source.data point to the same area.**
+Thus, when the second pointer is destroyed/goes out of scope, the data is lost upon calling the destructor.
+ 
 
 
