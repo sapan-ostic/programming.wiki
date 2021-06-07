@@ -25,6 +25,9 @@ Account::Account(const Account &source); // pass by reference
 3. For pointer data members, pointer will be copied and not the data it pointing to. 
 
 ### Shallow Vs Deep Copy
+1. memberwise copy, each member data is copied from source
+2. pointer is copied, not what it is 
+
 1. Shallow Copy
 ```C++
 Account::Account(const Account &source)
@@ -35,5 +38,4 @@ Account::Account(const Account &source)
 Account::Account(const Account &source)
     :Account{source.name, source.balance}{
 }
-
 ```
