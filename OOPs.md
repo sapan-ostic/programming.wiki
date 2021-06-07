@@ -69,74 +69,56 @@ To avoid duplicate include guards of class header files using:
 
 # endif // _ACCOUNT_H_
 ```
-### Inheritance
-Creates new classes from existing class but with additional features. Example, class Geometry is inherited by class Square, Circle, etc.
-
+### Constructor and Destructor
+1. Function overloading is possible
+2. Constructors and destructors have no return.
+3. By default, compiler builds empty constructor with attributes initialized randomly.
 ```C++
-class Base{ //or parent, super class
-   int p1;
-   int p2;
-   int p3;
+Account::Account(); // no args
+Account::Account(double balance); // 1 args
+```
+4. In the following approach, the constructor first initializes attributes with random values and the assigns the user defined values.
+```C++
+Account::Account(){
+   double balance = 100; // initialized with garbage and then assigned value
+   std::string name = "sbi";
 }
+``` 
 
-// Inheritance
-class Derived: access-specifier Base{ // child, sub class
-   int d1;
-   int d2;
+### Constructor Initialization list
+```C++
+Account::Account():
+    balance{100},
+    name{"hdfc"}
+{
+  // do something here 
 }
 ```
-Access specifiers can be: `public, private(default) or protected`
 
-### Notes
-1. Inheritance has "is-a relationship". i.e. **derived class _is a_ base class.**, circle is a shape, savings acct is an account.
-   1. Public Inheritance
-   2. Derived class object can be used wherever base class is used.
-      ```C++
-      Derived d1;
-      std::vector<Derived> d_vect {d1};
-      d_vect.push_back(Base b1);
-      ```
-2. Generalization reduces code, specialization adds unique features. 
-3. Provide Inheritance or Class Hierarchies
-4. Access Specifiers
-   1. `public`: 'is-a' relationship 
-
-### Access methods
-Base attributes are ...
-
-1. Class
-   1. public: accessible outside class
-   2. protected: public in heritance, private otherwise
-   3. private: accessible only within class
-2. public inheritance
-   1. public: accessible in/outside derived class
-   2. protected: public in derived, private otherwise
-   3. private: not accessible in derived class
-3. protected inheritance
-   1. public: accessible within the derived/hierarchical classes
-   2. protected: accessible within the derived/hierarchical classes
-   3. private: not accessible
-4. private inheritance
-   1. public: accessible only inside the derived class
-   2. protected: accessible only inside the derived class
-   3. private: not accessible
-
-### Inheritance Vs Composition
-1. Inheritance: "is-a", Composition: "has-a"
-   1. Employee 'is-a' Person 
-   2. Savings Account 'is-a' Account
-   3. Employee 'has-a' salary
-   4. Person 'has-a' account 
- 
-### Composition Example
+### Constructor delegation
+Use most versatile constructor to create other constructors.
 ```C++
-class Person{
-private:
-   std::string name; // has-a name
-   Account account;  // has-a account  
-};
+Account::Account(double bal_val, std::string name_val):
+    name{name_val},
+    balance(bal_val){
+}
+Account::Account(double bal_val):
+    Account{bal_val, ""}{
+}
+Account::Account(std::string name_val):
+    Account{0, name_val}{
+}
 ```
-### Notes:
+
+### Default parameters
+Most simple method is to define constructor with default arguments.
+```C++
+Account::Account(std::string name="None", double balance=0);
+```
+**Note: Use default arguments in method prototype only.**
+
+
+### Copy Constructors:
 1. Copy of the object is made and done by C++ in-built copy-constructors:
    1. Passed by value
    ```C++
@@ -249,3 +231,72 @@ Move::Move(Move &&source):
 }
 ```
 **Note: Move constructors will called for r-values not copy constructors**
+
+### Inheritance
+Creates new classes from existing class but with additional features. Example, class Geometry is inherited by class Square, Circle, etc.
+
+```C++
+class Base{ //or parent, super class
+   int p1;
+   int p2;
+   int p3;
+}
+
+// Inheritance
+class Derived: access-specifier Base{ // child, sub class
+   int d1;
+   int d2;
+}
+```
+Access specifiers can be: `public, private(default) or protected`
+
+### Notes
+1. Inheritance has "is-a relationship". i.e. **derived class _is a_ base class.**, circle is a shape, savings acct is an account.
+   1. Public Inheritance
+   2. Derived class object can be used wherever base class is used.
+      ```C++
+      Derived d1;
+      std::vector<Derived> d_vect {d1};
+      d_vect.push_back(Base b1);
+      ```
+2. Generalization reduces code, specialization adds unique features. 
+3. Provide Inheritance or Class Hierarchies
+4. Access Specifiers
+   1. `public`: 'is-a' relationship 
+
+### Access methods
+Base attributes are ...
+
+1. Class
+   1. public: accessible outside class
+   2. protected: public in heritance, private otherwise
+   3. private: accessible only within class
+2. public inheritance
+   1. public: accessible in/outside derived class
+   2. protected: public in derived, private otherwise
+   3. private: not accessible in derived class
+3. protected inheritance
+   1. public: accessible within the derived/hierarchical classes
+   2. protected: accessible within the derived/hierarchical classes
+   3. private: not accessible
+4. private inheritance
+   1. public: accessible only inside the derived class
+   2. protected: accessible only inside the derived class
+   3. private: not accessible
+
+### Inheritance Vs Composition
+1. Inheritance: "is-a", Composition: "has-a"
+   1. Employee 'is-a' Person 
+   2. Savings Account 'is-a' Account
+   3. Employee 'has-a' salary
+   4. Person 'has-a' account 
+ 
+### Composition Example
+```C++
+class Person{
+private:
+   std::string name; // has-a name
+   Account account;  // has-a account  
+};
+```
+
