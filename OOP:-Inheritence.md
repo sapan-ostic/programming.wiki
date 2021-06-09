@@ -8,7 +8,8 @@ class Base{ //or parent, super class
 }
 
 // Inheritance
-class Derived: access-specifier Base{ // child, sub class
+class Derived: <span style="color: green"> access-specifier  </span>
+Base{ // child, sub class
    int d1;
    int d2;
 }
@@ -28,6 +29,7 @@ Access specifiers can be: `public, private(default) or protected`
 3. Provide Inheritance or Class Hierarchies
 4. Access Specifiers
    1. `public`: 'is-a' relationship 
+5. Multiple Inheritance: New class is created from two or more classes (not explored here).
 
 ### Access methods
 Base attributes are ...
