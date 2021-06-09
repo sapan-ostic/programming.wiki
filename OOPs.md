@@ -247,3 +247,28 @@ private:
 static int count_objects;
 ```
 
+### Struct 
+Structs are same as class except all members are public.
+```
+struct Person{
+   std::string name;
+   std::string get_name();
+   Person(std::string name):
+      name(name){
+   };
+}
+```
+### Friend of a class in C++
+1. Friend are functions or other classes that have access to private members of a class. 
+2. Can be independent functions or methods of other class.
+3. Must be explicitly declared in the class in the prototype.
+4. Friendship is not symmetric. A is friend of B but not vice versa. 
+5. Friendship is not transitive. A is friend of B, B is friend of C but A and C are not friends.
+```C++
+class Account{
+   friend void display_person(Person &p);
+}
+```
+6. Note that friend functions would still need the class object in order to access the private attributes. Otherwise we get not-defined error.
+**ToDo: Add implementation details for class ** 
+ 
