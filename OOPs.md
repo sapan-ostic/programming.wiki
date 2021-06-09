@@ -234,3 +234,16 @@ Move::Move(Move &&source):
 
 ### Const for class
 Suppose a function takes in const parameters. The class methods though dont change any members but the compiler may think that method may change the object. Hence best practice is to 
+```C++
+void Account::get_balance() const {
+   return balance;
+}
+```
+
+### Static for a class
+A static variable can be crucial at places like counting number of objects created. Instead of creating a variable outside the class it is much easier to create one inside the class.
+```C++ 
+private:
+static int count_objects;
+```
+
