@@ -8,8 +8,7 @@ class Base{ //or parent, super class
 }
 
 // Inheritance
-class Derived: <span style="color: green"> access-specifier  </span>
-Base{ // child, sub class
+class Derived: access-specifier Base{ // child, sub class
    int d1;
    int d2;
 }
