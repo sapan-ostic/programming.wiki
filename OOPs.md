@@ -232,12 +232,5 @@ Move::Move(Move &&source):
 ```
 **Note: Move constructors will called for r-values not copy constructors**
 
-### Inheritance
-Creates new classes from existing class but with additional features. Example, class Geometry is inherited by class Square, Circle, etc.
-
-```C++
-class Base{ //or parent, super class
-   int p1;
-   int p2;
-   int p3;
-}
+### Const for class
+Suppose a function takes in const parameters. The class methods though dont change any members but the compiler may think that method may change the object. Hence best practice is to 
