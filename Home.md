@@ -7,10 +7,10 @@
 7.  [Strings](https://github.com/sapan-ostic/programming/wiki/Strings)
     1.  [C Style Strings](https://github.com/sapan-ostic/programming/wiki/C-Style-Strings)
     2.  [C++ Strings](https://github.com/sapan-ostic/programming/wiki/std::Strings)
-8. [OOP]()
-   1. [Basics](https://github.com/sapan-ostic/programming/wiki/OOP:-Basics-Fundamentals)
+8. [OOP]
+   1. [Basics](https://github.com/sapan-ostic/programming/wiki/OOPs)
    2. [Inheritance](https://github.com/sapan-ostic/programming/wiki/OOP:-Inheritence)
-   3. [Inheritance Vs Composition](https://github.com/sapan-ostic/programming/wiki/OOP:-Inheritance-vs-Composition)
+   3. [Polymorphism]()
 9. [STL](https://github.com/sapan-ostic/programming/wiki/STL)
    1. [Maps](https://github.com/sapan-ostic/programming/wiki/Maps-(Associative-Containers))
 
