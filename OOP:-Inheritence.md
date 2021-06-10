@@ -65,3 +65,15 @@ private:
    Account account;  // has-a account  
 };
 ```
+
+### Few more notes to consider
+1. Base class constructor is called before the Derived class constructor.
+2. Derived Class can use the Base class information during the initialization. Hence, Base Class must be initialized first before the Derived Class.
+```C++
+Base base; // Base constructor called
+Derived derived; // Base constructor called
+                 // Derived constructor called
+```
+
+### How to initialize Base class constructor 
+
