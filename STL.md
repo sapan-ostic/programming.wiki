@@ -22,4 +22,4 @@ There are around 60 algorithms in two categories:
 1. **Modifying**: algorithms that modify containers. E.g. sort
 2. **Non-Modifying**: algorithms that don't modify containers. E.g. accumulate
 
-[Home](https://github.com/sapan-ostic/programming/wiki) [Next: Generic Programming](https://github.com/sapan-ostic/programming/wiki/STL:-Generic-Programming)
+[[Home]](https://github.com/sapan-ostic/programming/wiki) [[Next: Generic Programming]](https://github.com/sapan-ostic/programming/wiki/STL:-Generic-Programming)
