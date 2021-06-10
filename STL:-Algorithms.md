@@ -21,20 +21,18 @@ for (auto &it:v){
 ```
 
 ### STL Algorithms
-1. Sort: sort the container list
+1. **Sort**: sort the container list
 ```C++
 std::sort(v.begin(), v.end());
 ```
 
-2. Reverse: reverse the container list
+2. **Reverse**: reverse the container list
 ```C++
 std::reverse(v.begin(), v.end());
 ```
 
-3. Accumulate: take sum of all elements in container
+3. **Accumulate**: take sum of all elements in container
 ```C++
 int intial_sum = 0; // type matter here, use 0.0 for doubles
 int sum = std::accumulate(v.begin(), v.end(), intial_sum); //
 ```
-
-4. 
