@@ -32,7 +32,7 @@ std::cout << MAX('A', 'C') << std::endl; // C
 ```
 
 ### Problem with Macros
-```
+```C++
 #define SQUARE(a) a*a
 result = SQUARE(5); // 25
 result = 5*5; // 25
@@ -66,4 +66,16 @@ void some_function(T1 a, T2 b){
 }
 
 some_function(3, 'C');
+```
+
+### Operator overloading for Struct/Classes
+```C++
+struct Person{
+   std::string name;
+   int age;
+   // Operator Overloading
+   bool operator>(const Person& rhs) const{
+      return this->age>rhs.age;
+   }
+}
 ```
