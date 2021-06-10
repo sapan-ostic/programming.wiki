@@ -1,1 +1,0 @@
-[[Home]](https://github.com/sapan-ostic/programming/wiki)
