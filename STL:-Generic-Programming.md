@@ -22,7 +22,8 @@ int max(int a, int b){
 }
 std::cout << max(10, 5) << std::endl; // 10
 ```
-**Macros:**
+**Macros:** 
+Mostly used with C. Compatible with C++.
 ```C++
 #define MAX(a,b) ((a > b) ? a : b)
 std::cout << MAX(10, 5) << std::endl; // 10
@@ -42,4 +43,27 @@ result = 100/5*5; // 25
 Solution is using proper brackets. Hence, we must be very careful when using macros.
 ```C++
 #define SQUARE(a) (a*a)
+```
+
+### Function Templates
+Here instead of preprocessor, compiler generates the appropriate function/class from the blueprint as required. Note that the function/class is not created from their templates if they have not been called/used. 
+**Max function**
+```
+template<typename T>
+T max(T a, T b){
+   return (a > b) ? a : b;
+}
+std::cout << max(5.5, 2.3) << std::endl; // 5.5, type identified automatically
+std::cout << max<int>(5.5, 2.3) << std::endl; // 5, type set by user
+```
+**Note:** Our template works as long as the `>` operator is supported by the data. For classes operator must be overloaded for the max template to be used with class objects. 
+
+**Multiple template parameters**
+```C++
+template <typename T1, typename T2>
+void some_function(T1 a, T2 b){
+   std::cout << a << " " << b << std::endl;
+}
+
+some_function(3, 'C');
 ```
