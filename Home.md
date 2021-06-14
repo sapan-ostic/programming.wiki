@@ -17,4 +17,4 @@
 ### Algorithms
 1. [Dynamic Programming](https://github.com/sapan-ostic/programming/wiki/Dynamic-Programming)
 2. [Recursion](https://github.com/sapan-ostic/programming/wiki/Recursion)
-3. 
+3. [Graphs](https://github.com/sapan-ostic/programming/wiki/Graphs:-Dijkstra-Algorithm)
