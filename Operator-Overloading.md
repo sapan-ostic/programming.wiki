@@ -1,6 +1,6 @@
 Operator Overloading comes into play mainly when we want to overload operators for classes. 
 
-1. Addition
+1. **Addition & Multiplication**
 ```C++
 Vector2 struct{
   float x,y;
@@ -23,3 +23,27 @@ Vector2 struct{
 ```
 **Note: here object left to `+` is the base struct whose methods are called.**
 
+2. 
+```C++
+template <typename T>
+T min(T a, T b){
+return a<b?a:b
+}
+struct Person{
+   std::string name;
+   int age;
+   
+   Person(std::string name, int age):
+      name(name), 
+      age(age){}
+
+   // Operator Overloading
+   bool operator<(const Person& rhs) const{
+      return this->age<rhs.age;
+   }
+}
+
+Person p1("Curly", 50);
+Person p2("Moe", 34);
+Person p3 = min(p1, p2);
+```
