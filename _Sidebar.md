@@ -12,9 +12,11 @@
    2. [Inheritance](https://github.com/sapan-ostic/programming/wiki/OOP:-Inheritence)
    3. [Polymorphism]()
 9. [STL](https://github.com/sapan-ostic/programming/wiki/STL)
-   1. [Maps](https://github.com/sapan-ostic/programming/wiki/Maps-(Associative-Containers))
+   1. [Generic Programming](https://github.com/sapan-ostic/programming/wiki/STL:-Generic-Programming)
+   2. [Algorithms](https://github.com/sapan-ostic/programming/wiki/STL:-Algorithms)
+   3. [Maps](https://github.com/sapan-ostic/programming/wiki/Maps-(Associative-Containers))
 
 ### Algorithms
 1. [Dynamic Programming](https://github.com/sapan-ostic/programming/wiki/Dynamic-Programming)
 2. [Recursion](https://github.com/sapan-ostic/programming/wiki/Recursion)
-3. 
+3. [Graphs](https://github.com/sapan-ostic/programming/wiki/Graphs:-Dijkstra-Algorithm)
