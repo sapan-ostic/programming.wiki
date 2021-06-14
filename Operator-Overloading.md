@@ -21,5 +21,5 @@ Vector2 struct{
   Vector2 c = a + b; // output:= x: 2 y: 3
 }
 ```
-**Note: here object left to `+` is the base struct whose methods are called. **
+**Note: here object left to `+` is the base struct whose methods are called.**
 
