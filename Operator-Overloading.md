@@ -1,7 +1,7 @@
 Operator Overloading comes into play mainly when we want to overload operators for classes. 
 
 1. Addition
-```
+```C++
 Vector2 struct{
   float x,y;
   Vector2(float x, float y):
