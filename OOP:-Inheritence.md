@@ -1,3 +1,4 @@
+[OOPS Basics](https://github.com/sapan-ostic/programming/wiki/OOPS:-Basics) < [Home](https://github.com/sapan-ostic/programming/wiki) > [Polymorphism]( ) 
 Creates new classes from existing class but with additional features. Example, class Geometry is inherited by class Square, Circle, etc.
 
 ```C++
@@ -77,3 +78,4 @@ Derived derived; // Base constructor called
 
 ### How to initialize Base class constructor 
 
+[OOPS Basics](https://github.com/sapan-ostic/programming/wiki/OOPS:-Basics) < [Home](https://github.com/sapan-ostic/programming/wiki) > [Polymorphism]( )
