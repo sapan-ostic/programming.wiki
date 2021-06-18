@@ -1,8 +1,8 @@
 ### Why OOP?
 1. Encapsulation: OOP binds Data and functions that manipulate that data together.
-2. Information Hiding
-3. Inheritance
-4. Polymorphism
+2. Information Hiding: private and protected members of class
+3. Inheritance: 
+4. Polymorphism:
 
 ### Declaring Classes and Objects
 ```C++
