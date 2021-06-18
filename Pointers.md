@@ -11,6 +11,17 @@ int i{10}, j{20};
 int *ptr = &i;   // a pointer to int with address of i (1,2,3)
 ptr = &j; // ptr points to address of j (4)
 int *p = nullptr; // p doesn't point to anything (5) 
-int m = *ptr; // m stores the value ptr points to
+int m = *ptr; // m stores the value ptr points to (6)
 ```
 
+### Pointer and Object lifetimes
+1. Pointer and the object its pointing may have different lifetimes.
+```C++
+void foo(int* s){
+   // address of s: 200
+}
+int data = 10;
+int *p = &data;
+foo(p); 
+```
+Note: Here we pass a pointer which is nothing but a int. We are not passing the address of pointer. So, a copy of pointer is created. 
