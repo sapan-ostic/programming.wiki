@@ -1,3 +1,4 @@
+[OOPS](https://github.com/sapan-ostic/programming/wiki/OOPS) < [Basics](https://github.com/sapan-ostic/programming/wiki/OOPS:-Basics) > [Inheritance](https://github.com/sapan-ostic/programming/wiki/OOP:-Inheritence) 
 
 ### Why OOP?
 1. Encapsulation: OOP binds Data and functions that manipulate that data together.
