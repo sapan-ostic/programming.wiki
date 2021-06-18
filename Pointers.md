@@ -25,3 +25,14 @@ int *p = &data; // 100
 foo(p); 
 ```
 Note: Here we pass a pointer which is nothing but a int. We are not passing the address of pointer. So, a copy of pointer is created. 
+
+Conversely, in following case pointer exists but not the data. 
+```C++
+int* g(){
+   int i = 0; // i begins 
+   return &i; // address of i 
+}             // scope of i ends here
+
+int *p = g(); // address has garbage now
+```
+
