@@ -21,7 +21,7 @@ void foo(int* s){
    // address of s: 200
 }
 int data = 10;
-int *p = &data;
+int *p = &data; // 100
 foo(p); 
 ```
 Note: Here we pass a pointer which is nothing but a int. We are not passing the address of pointer. So, a copy of pointer is created. 
