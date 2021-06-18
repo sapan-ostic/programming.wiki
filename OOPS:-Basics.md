@@ -1,3 +1,4 @@
+
 ### Why OOP?
 1. Encapsulation: OOP binds Data and functions that manipulate that data together.
 2. Information Hiding: private and protected members of class
@@ -272,3 +273,4 @@ class Account{
 6. Note that friend functions would still need the class object in order to access the private attributes. Otherwise we get not-defined error.
 **ToDo: Add implementation details for class ** 
  
+[OOPS](https://github.com/sapan-ostic/programming/wiki/OOPS) < [Basics](https://github.com/sapan-ostic/programming/wiki/OOPS:-Basics) > [Inheritance](https://github.com/sapan-ostic/programming/wiki/OOP:-Inheritence) 
