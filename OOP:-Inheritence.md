@@ -97,8 +97,6 @@ Derived(int x): // overloaded constructor
      Base(x),
      double_val{x*2}{
 }
-
-public:
 };
 ``` 
 
