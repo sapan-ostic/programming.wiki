@@ -83,6 +83,27 @@ Derived derived; // Base constructor called
 2. How to invoke/use Base Class constructor, destructor and overloaded operators in derived class?
 
 ### Initialize Base class constructor from Derived Class Constructor
+```C++
+class Base{
+public:
+   Base();  // no-arg constructor
+   Base(int);  // overloaded constructor
+};
 
+class Derived : public Base{
+public:
+Derived(); // no-arg constructor
+Derived(int x): // overloaded constructor
+     Base(x),
+     double_val{x*2}{
+}
+
+public:
+};
+``` 
+
+
+
+ 
 
 [OOPS Basics](https://github.com/sapan-ostic/programming/wiki/OOPS:-Basics) < [Home](https://github.com/sapan-ostic/programming/wiki) > [Polymorphism]( )
