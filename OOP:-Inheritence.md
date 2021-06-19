@@ -68,7 +68,7 @@ private:
 };
 ```
 
-### Few more notes to consider
+### Constructors and Destructors
 1. Base class constructor is called before the Derived class constructor.
 2. Derived Class can use the Base class information during the initialization. Hence, Base Class must be initialized first before the Derived Class.
 ```C++
@@ -76,7 +76,13 @@ Base base; // Base constructor called
 Derived derived; // Base constructor called
                  // Derived constructor called
 ```
+3. When deleting a Derived class object, Derived class destructor is called before the base class destructor.
 
-### How to initialize Base class constructor 
+### Questions:
+1. How to intialize Base Class constructor from Derived class? 
+2. How to invoke/use Base Class constructor, destructor and overloaded operators in derived class?
+
+### Initialize Base class constructor from Derived Class Constructor
+
 
 [OOPS Basics](https://github.com/sapan-ostic/programming/wiki/OOPS:-Basics) < [Home](https://github.com/sapan-ostic/programming/wiki) > [Polymorphism]( )
