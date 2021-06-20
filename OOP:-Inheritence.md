@@ -131,9 +131,13 @@ delete bObj;
 ```
 **Here, the Base Destructor is called but not the derived one. Hence if there are any raw pointers in the derived class, it results in memory leak.** To avoid this problem, we need to mark the Base Destructor as virtual. This updates the correct destructor in the vtable (something which tracks the corrected methods to be called in runtime/execution). This is basically the polymorphism.   
 
-### Static Binding
-1. C++ decides which methods to be called at the compile time. 
-2. Default Binding
+### Static Binding Vs Dynamic Binding
+1. Static/Early: C++ decides which methods to be called at the compile time.
+   Dynamic/Late: C++ decides which methods to be called at the runtime.
+2. Static Binding is used by default.
+3. Function calls are linked with definations during compile/run time respectively.
+4. Static : function overloading
+   Dynamic: virtual functions (as pointers are created in runtime)
 
 ### Multiple Inheritance
 ```C++
