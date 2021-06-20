@@ -87,6 +87,33 @@ virtual ~Base();
 ```
 
 <h3 id="6-override-final">6. Override and Final specifiers</h3>
+Virtual functions must have same signature. But we might make a mistake and not overload the function in the derived class. To avoid such mistakes we use `override` specifier in the derived class. 
+```
+virtual void display_class() override {
+}  
+```
+
+The final specifier is used to avoid further inheritance/polymorphism. 
+The final specifier are used in two context:
+1. Class level: prevents class from being derived from
+2. method level: prevents virtual methods from overridden in derived class.
+
+```C++
+class SomeClass final{}; // cant be derived 
+
+class Derived final : public Base {}; // No class can be derived from Derived Class
+```
+For methods:
+```C++
+class A{
+virtual void do_something();
+};
+
+class B : public A{
+void do_something() final override; // No class can override this method in further hierarchy
+};
+```
+
 <h3 id="7-base-class-reference">7. Using Base Class reference</h3>
 <h3 id="8-virtual-funtion-abstract-class">8. Pure Virtual Function and Abstract Class</h3>
 <h3 id="9-interfaces">9. Abstract Class as Interfaces</h3>
