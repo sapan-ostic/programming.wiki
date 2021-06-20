@@ -12,7 +12,25 @@ Summary:
 9. [Abstract Class as Interfaces](#9-interfaces)
 
 <h3 id="1-what-is-polymorphusm">1. What is Polymorphism?</h3>
+Polymorphism is ability of methods to exhibit different behaviors in inheritance.
+
+Mainly two types:
+1. Static/Compile time/Early Binding: Function overloading, operator overloading
+2. Dynamic/Run time/Late Binding: function overriding
+
+Motivation:
+```C++
+Base* basePtr = new Derived();
+basePtr->display_class();
+```
+Here, the `Base::display_class()` method is called instead of `Derived::display_class()` as we have a base class pointer.
+We want to use derived class methods whenever Derived class instance is created. 
+
+Thus, polymorphism allows dynamic binding, where the program will check in runtime what the pointer is pointing to and correct method will be called.
+ 
 <h3 id="2-using-base-class-pointers">2. Using Base Class Pointers</h3>
+To solve the previous problem
+
 <h3 id="3-static-vs-dynamic">3. Static Vs Dynamic Binding</h3>
 <h3 id="4-virtual-functions">4. Virtual Functions</h3>
 <h3 id="5-virtual-destructors">5. Virtual Destructors</h3>
