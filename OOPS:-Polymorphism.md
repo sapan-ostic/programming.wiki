@@ -24,12 +24,24 @@ Base* basePtr = new Derived();
 basePtr->display_class();
 ```
 Here, the `Base::display_class()` method is called instead of `Derived::display_class()` as we have a base class pointer.
-We want to use derived class methods whenever Derived class instance is created. 
-
+We want to use derived class methods whenever Derived class instance is created. To do this, we define the base class function with `virtual` specifier.  
+```C++
+virtual void Base::display_class();
+```
 Thus, polymorphism allows dynamic binding, where the program will check in runtime what the pointer is pointing to and correct method will be called.
  
 <h3 id="2-using-base-class-pointers">2. Using Base Class Pointers</h3>
-To solve the previous problem
+The Base Class pointer can come very handy when dealing with multiple derived classes. 
+```C++
+Derived1 d1 = new Derived1();
+Derived2 d2 = new Derived2();
+Derived3 d3 = new Derived3();
+vector<Base*> vectEntity {d1, d2, d3};
+for(int i{0}; i<vectEntity.size(); i++){
+   vectEntity[i]->display_class();
+}
+```
+Thus, we can collect all derived classes into single container due to the Base class abstraction. 
 
 <h3 id="3-static-vs-dynamic">3. Static Vs Dynamic Binding</h3>
 <h3 id="4-virtual-functions">4. Virtual Functions</h3>
