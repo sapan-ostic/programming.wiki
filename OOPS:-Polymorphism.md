@@ -116,6 +116,7 @@ void do_something() final override; // No class can override this method in furt
 
 <h3 id="7-base-class-reference">7. Using Base Class reference</h3>
 Instead of passing each of the derived class to the functions, we can pass the Base class by reference to the function. The Polymorphism would enable dynamic binding and choose the correct method to be executed. 
+
 ```C++
 void display_class(Base& source){
     source.get_int();  // get_int() is a virtual function
