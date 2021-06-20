@@ -41,6 +41,7 @@ vector<Base*> vectEntity {d1, d2, d3};
 for(int i{0}; i<vectEntity.size(); i++){
    vectEntity[i]->display_class();
 }
+delete d1, d2, d3;
 ```
 Thus, we can collect all derived classes into single container due to the Base class abstraction. 
 
