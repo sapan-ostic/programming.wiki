@@ -128,6 +128,23 @@ display_class(d); // displays derived class
 ```
 
 <h3 id="8-virtual-funtion-abstract-class">8. Pure Virtual Function and Abstract Class</h3>
+**Pure Virtual Function:**
+1. Specified with "=0" in its declaration.
+```C++
+virtual void display_class()=0; // pure virtual function
+```
+2. Typically do not provide any implementation. 
+
+**Abstract Class:**
+1. Abstract Class cannot be instantiated. 
+2. There must be atleast one pure virtual function.
+3. Used as Base class (Template) in the Class Hierarchies.
+
+**Concrete Class:**
+1. Used to instantiate a objects from
+2. 
+
+
 <h3 id="9-interfaces">9. Abstract Class as Interfaces</h3>
 
 
