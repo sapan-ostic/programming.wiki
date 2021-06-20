@@ -82,6 +82,19 @@ Derived derived; // Base constructor called
 1. How to intialize Base Class constructor from Derived class? 
 2. How to invoke/use Base Class constructor, destructor and overloaded operators in derived class?
 
+### Something very important to understand 
+Always remember that Derived class is the Base Class. Thus following operation is totally valid. 
+```C++
+Base* basePtr = new Derived(); 
+```
+Here, we have created a Base pointer to Derived class object. Similarly we can, 
+```C++
+vector<Base> vect;
+vect.push_back(Derived(1));
+vect.push_back(Derived(2));
+``` 
+We can add Derived Class objects into the Base class vector as "Derived class is a Base class". Vice versa is not true. 
+
 ### Initialize Base class constructor from Derived Class Constructor
 ```C++
 class Base{
@@ -100,7 +113,16 @@ Derived(int x): // overloaded constructor
 };
 ``` 
 
+### Copy Constructor and Destructor in Inheritance
+```C++
+class Derived : public Base{
+   Derived(const Derived& source):
+      Base(other)
+}
 
+
+
+```
 
  
 
