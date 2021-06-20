@@ -26,7 +26,10 @@ basePtr->display_class(); // display Base Class
 Here, the `Base::display_class()` method is called instead of `Derived::display_class()` as we have a base class pointer.
 We want to use derived class methods whenever Derived class instance is created. To do this, we define the base class function with `virtual` specifier.  
 ```C++
-virtual void Base::display_class();
+class Base{
+public: 
+   virtual void display_class();
+};
 ```
 Thus, polymorphism allows dynamic binding, where the program will check in runtime what the pointer is pointing to and correct method will be called.
  
@@ -46,8 +49,43 @@ delete d1, d2, d3;
 Thus, we can collect all derived classes into single container due to the Base class abstraction. 
 
 <h3 id="3-static-vs-dynamic">3. Static Vs Dynamic Binding</h3>
+1. Static/Early: C++ decides which methods to be called at the compile time.
+   Dynamic/Late: C++ decides which methods to be called at the runtime.
+2. Static Binding is used by default.
+3. Function calls are linked with definations during compile/run time respectively.
+4. Static : function overloading
+   Dynamic: virtual functions (as pointers are created in runtime)
+
 <h3 id="4-virtual-functions">4. Virtual Functions</h3>
+1. Redefined functions are statically bound.
+2. Overridden functions are dynamically bound.
+
+Syntax:
+```C++
+class Base{
+public: 
+   virtual void display_class();
+};
+
+class Derived : public Base{
+public:
+   virtual void display_class();
+}
+``` 
+
 <h3 id="5-virtual-destructors">5. Virtual Destructors</h3>
+Derived class objects defined by Base class pointers must be handled carefully.
+```C++
+Base* p = new Derived();
+delete p;
+```
+Here if Base class destructor is not made virtual may result in memory leakage as derived class destructor is not called.
+Thus use:
+
+```C++
+virtual ~Base();
+```
+
 <h3 id="6-override-final">6. Override and Final specifiers</h3>
 <h3 id="7-base-class-reference">7. Using Base Class reference</h3>
 <h3 id="8-virtual-funtion-abstract-class">8. Pure Virtual Function and Abstract Class</h3>
