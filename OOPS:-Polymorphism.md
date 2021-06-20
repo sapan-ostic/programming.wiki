@@ -32,6 +32,7 @@ Thus, polymorphism allows dynamic binding, where the program will check in runti
  
 <h3 id="2-using-base-class-pointers">2. Using Base Class Pointers</h3>
 The Base Class pointer can come very handy when dealing with multiple derived classes. 
+
 ```C++
 Derived1 d1 = new Derived1();
 Derived2 d2 = new Derived2();
