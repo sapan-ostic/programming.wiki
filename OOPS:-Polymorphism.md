@@ -1,4 +1,4 @@
-[Inheritance](https://github.com/sapan-ostic/programming/wiki/OOP:-Inheritence) < [Home](https://github.com/sapan-ostic/programming/wiki) >
+[Inheritance](https://github.com/sapan-ostic/programming/wiki/OOP:-Inheritence) < [Home](https://github.com/sapan-ostic/programming/wiki) > [OOD](https://github.com/sapan-ostic/programming/wiki/Object-Oriented-Design-(OOD))
 
 Summary:
 1. [What is Polymorphism?](#1-what-is-polymorphism)
@@ -228,4 +228,4 @@ handle = getImageHandler(action);
 handle->processImage(source);
 ```
 
-[Inheritance](https://github.com/sapan-ostic/programming/wiki/OOP:-Inheritence) < [Home](https://github.com/sapan-ostic/programming/wiki) >
+[Inheritance](https://github.com/sapan-ostic/programming/wiki/OOP:-Inheritence) < [Home](https://github.com/sapan-ostic/programming/wiki) > [OOD](https://github.com/sapan-ostic/programming/wiki/Object-Oriented-Design-(OOD))
