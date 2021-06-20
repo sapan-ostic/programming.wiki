@@ -228,29 +228,4 @@ handle = getImageHandler(action);
 handle->processImage(source);
 ```
 
-```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 [Inheritance](https://github.com/sapan-ostic/programming/wiki/OOP:-Inheritence) < [Home](https://github.com/sapan-ostic/programming/wiki) >
