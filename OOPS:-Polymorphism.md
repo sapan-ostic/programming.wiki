@@ -139,14 +139,96 @@ virtual void display_class()=0; // pure virtual function
 1. Abstract Class cannot be instantiated. 
 2. There must be atleast one pure virtual function.
 3. Used as Base class (Template) in the Class Hierarchies.
+4. The Derived class methods must override the pure virtual function otherwise the Derived Class will also be an abstract class. Additional benefit is that it forces the Derived Class to implement the methods otherwise they become abstract class. 
+
+```C++
+class Shape{  // Abstract
+public:
+   virtual void draw()=0;  
+   virtual void rotate()=0; 
+   virtual ~Shape();
+}
+```
 
 **Concrete Class:**
 1. Used to instantiate a objects from
 2. 
 
+```C++
+class Circle : public Shape {
+public:
+   virtual void draw() override{
+      // code to draw circle 
+   } 
+
+   virtual void draw() override{
+      // code to draw circle 
+   }
+
+   virtual ~Circle(); 
+}
+```
+
+Thus,
+```C++
+Shape shape(); // Error
+Shape* shape = new Shape(); // Error
+
+Shape* shape = new Circle(); // valid 
+```
 
 <h3 id="9-interfaces">9. Abstract Class as Interfaces</h3>
+Interfaces are the abstract class with all virtual methods. It acts as an template for the derived classes. It makes the derived classes compulsory to implement these methods.
 
+Interfaces come handy for following reasons:
+1. Interfaces allow programmers to be more abstract when referencing to objects. 
+
+Example, we want to perform Blur, Brighten, Crop actions on an image. We can create an `ImageHandler` interface that can be then derived by the actions.  
+```C++
+class ImageHandler{
+public:
+   virtual void processImage(Image* input)=0;
+}
+
+class Blur : public ImageHandler {
+public:
+    virtual void processImage(Image* input){
+       // blur image
+    }
+}
+
+class Brighten : public ImageHandler {
+public:
+    virtual void processImage(Image* input){
+       // brighten image
+    }
+}
+
+class Crop : public ImageHandler {
+public:
+    virtual void processImage(Image* input){
+       // crop image
+    }
+}
+
+ImageHandler* getImageHandler(string action){
+   ImageHandler* handle{nullptr}; 
+   if (action=="Blur")
+        handle = new Blur();
+   if (action = "Crop")
+        handle = new Crop();
+   if (action = "Brighten")
+        handle = new Brighten();
+   return handle;
+}
+
+Then we can simply call 
+```C++
+handle = getImageHandler(action);
+handle->processImage(source);
+```
+
+```
 
 
 
