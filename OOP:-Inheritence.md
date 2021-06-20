@@ -117,13 +117,11 @@ Derived(int x): // overloaded constructor
 ```C++
 class Derived : public Base{
    Derived(const Derived& source):
-      Base(other)
+      Base(other),
+      {derived class initializer list}{
 }
-
-
-
+};
 ```
 
- 
 
 [OOPS Basics](https://github.com/sapan-ostic/programming/wiki/OOPS:-Basics) < [Home](https://github.com/sapan-ostic/programming/wiki) > [Polymorphism]( )
