@@ -221,6 +221,7 @@ ImageHandler* getImageHandler(string action){
         handle = new Brighten();
    return handle;
 }
+``` 
 
 Then we can simply call 
 ```C++
