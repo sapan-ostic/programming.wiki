@@ -151,8 +151,7 @@ public:
 ```
 
 **Concrete Class:**
-1. Used to instantiate a objects from
-2. 
+Used to instantiate a objects from
 
 ```C++
 class Circle : public Shape {
