@@ -87,7 +87,9 @@ Always remember that Derived class is the Base Class. Thus following operation i
 ```C++
 Base* basePtr = new Derived(); 
 ```
-Here, we have created a Base pointer to Derived class object. Similarly we can, 
+Here, we have created a Base pointer that points to Derived instance. Remember, at the end its a derived instance. 
+
+Similarly we can, 
 ```C++
 vector<Base> vect;
 vect.push_back(Derived(1));
@@ -122,6 +124,11 @@ class Derived : public Base{
 }
 };
 ```
-
+For Destructor, consider the following example,
+```C++
+Base* bObj = new Derived();
+delete bObj;
+```
+**Here, the Base Destructor is called but not the derived one. Hence if there are any raw pointers in the derived class, it results in memory leak.** To avoid this problem, we need to mark the Base Destructor as virtual. This updates the correct destructor in the vtable (something which tracks the corrected methods to be called in runtime/execution). This is basically the polymorphism.   
 
 [OOPS Basics](https://github.com/sapan-ostic/programming/wiki/OOPS:-Basics) < [Home](https://github.com/sapan-ostic/programming/wiki) > [Polymorphism]( )
