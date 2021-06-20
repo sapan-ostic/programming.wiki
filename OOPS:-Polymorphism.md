@@ -21,7 +21,7 @@ Mainly two types:
 Motivation:
 ```C++
 Base* basePtr = new Derived();
-basePtr->display_class();
+basePtr->display_class(); // display Base Class
 ```
 Here, the `Base::display_class()` method is called instead of `Derived::display_class()` as we have a base class pointer.
 We want to use derived class methods whenever Derived class instance is created. To do this, we define the base class function with `virtual` specifier.  
