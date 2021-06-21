@@ -29,10 +29,10 @@ public:
 
 class Factory{
 public: 
-   virtual Product* create(ProductId);
+   virtual Product* createProduct(ProductId);
 };
 
-Product* Factory::create(ProductId){
+Product* Factory::createProduct(ProductId){
    Product* p{nullptr};
    if(ProductId==1)
       p = new ProductA();
