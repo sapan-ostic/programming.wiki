@@ -98,4 +98,7 @@ Suppose here, we have multiple combination of products coming from multiple fact
 3. Prototype
 4. Builder + Director
 5. Singleton
+_A class that gaurantees only one instance and global access point to it_
+
+
 
