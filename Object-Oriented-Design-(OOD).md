@@ -16,6 +16,7 @@ class Creator{
 public: 
    virtual Product* create(ProductId);
 };
+
 Product* Creator::create(ProductId){
    Product* p{nullptr};
    if(ProductId==1)
@@ -23,7 +24,7 @@ Product* Creator::create(ProductId){
    if(ProductId==2)
       p = new Product2();
    return p;
-};
+}
 ```
 
 2. Abstract Factory
