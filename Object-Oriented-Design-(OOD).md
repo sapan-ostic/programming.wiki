@@ -12,15 +12,19 @@ _Responsible for efficent object creation mechanisms which increase the flexibil
 
 Simply put its a method that creates an object. 
 ```C++
-Product* factoryMethod(){
-   Product p = new Product();
-   p->aField = 1;
-   p->someField = 2;
-   p->someMethod();
+Class Creator{
+public: 
+   virtual Product* create(ProductId);
+};
+Product* Creator::create(ProductId){
+   Product* p{nullptr};
+   if(ProductId==1)
+      p = new Product1();
+   if(ProductId==2)
+      p = new Product2();
    return p;
-}
+};
 ```
-
 
 2. Abstract Factory
 3. Prototype
