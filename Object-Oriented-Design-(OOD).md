@@ -9,8 +9,8 @@
 _Responsible for efficent object creation mechanisms which increase the flexibility and reuse of existing code_
 
 **1. Factory Method (Virtual Constructor)**
-
 _Simply put its a method that creates an object._ 
+
 ```C++
 class Creator{
 public: 
@@ -29,6 +29,54 @@ Product* Creator::create(ProductId){
 
 ### 2. Abstract Factory (Kit)
 _Enables production of families of related objects without specifying their concrete classes._
+
+Suppose here, we have multiple combination of products coming from multiple factories. We can abstract the products together and also the factory.
+```
+- abstractFactory()
+-- FactoryA();  // ChessFactory
+----ProductA1();  // ChessBoard
+----ProductA2();  // ChessPeices
+
+-- FactoryB();  // ScrabbleFactory
+----ProductB1();  // ScrabbleBoard
+----ProductB2();  // ScrabblePieces
+
+- abstractProduct1(); // Board
+-- ProductA1();  // ChessBoard 
+-- ProductB1();  // ScarbbleBoard
+
+- abstractProduct2(); // Pieces
+-- ProductA2();  // ChessPieces
+-- ProductB2();  // ScrabblePieces
+```
+
+```C++
+class Creator{
+public:
+   virtual Factory* createFactory(char ProductId){
+       Factory* f{nullptr};
+       if(ProductId=='A')
+          f = new FactoryA(ProductId);
+       if(ProductId=='B')
+          f = new FactoryB(ProductId);
+       return f;
+   }
+}
+
+class FactoryA : public Factory{
+public:
+   // assume constructor implemented 
+
+   virtual Product1* createProduct1() override {
+      Product1* p1 {nullptr};
+      if(ProductId=='A')
+          p1 = new Product1();
+          
+   }
+
+}
+```
+
 
 3. Prototype
 4. Builder + Director
