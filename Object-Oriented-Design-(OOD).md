@@ -12,7 +12,7 @@ _Responsible for efficent object creation mechanisms which increase the flexibil
 
 Simply put its a method that creates an object. 
 ```C++
-Class Creator{
+class Creator{
 public: 
    virtual Product* create(ProductId);
 };
