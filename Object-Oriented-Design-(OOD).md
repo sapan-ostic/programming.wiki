@@ -9,6 +9,7 @@
 _Responsible for efficent object creation mechanisms which increase the flexibility and reuse of existing code_
 
 **1. Factory Method (Virtual Constructor)**
+
 Simply put its a method that creates an object. 
 ```C++
 Product* factoryMethod(){
