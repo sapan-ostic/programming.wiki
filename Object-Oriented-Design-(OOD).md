@@ -90,34 +90,6 @@ Suppose here, we have multiple combination of products coming from multiple fact
   ProductB2; // ScrabblePieces
 ```
 
-```C++
-class Creator{
-public:
-   virtual Factory* createFactory(char ProductId){
-       Factory* f{nullptr};
-       if(ProductId=='A')
-          f = new FactoryA(ProductId);
-       if(ProductId=='B')
-          f = new FactoryB(ProductId);
-       return f;
-   }
-}
-
-class FactoryA : public Factory{
-public:
-   // assume constructor implemented 
-
-   virtual Product1* createProduct1() override {
-      Product1* p1 {nullptr};
-      if(ProductId=='A')
-          p1 = new Product1();
-          
-   }
-
-}
-```
-
-
 3. Prototype
 4. Builder + Director
 5. Singleton
