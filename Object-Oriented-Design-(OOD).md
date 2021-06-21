@@ -53,22 +53,41 @@ _Enables production of families of related objects without specifying their conc
 
 Suppose here, we have multiple combination of products coming from multiple factories. We can abstract the products together and also the factory.
 ```xml
-- abstractFactory()
--- FactoryA();  // ChessFactory
-----ProductA1();  // ChessBoard
-----ProductA2();  // ChessPeices
 
--- FactoryB();  // ScrabbleFactory
-----ProductB1();  // ScrabbleBoard
-----ProductB2();  // ScrabblePieces
+- client
+  + getFactory(type)
+  + Product = factory->buildProduct();
+  + Product->show()
 
-- abstractProduct1(); // Board
--- ProductA1();  // ChessBoard 
--- ProductB1();  // ScarbbleBoard
+- abstractFactory
+  Product;
+    + getProduct1();
+    + getProduct2();
+    + buildProduct();
 
-- abstractProduct2(); // Pieces
--- ProductA2();  // ChessPieces
--- ProductB2();  // ScrabblePieces
+- FactoryA  // ChessFactory
+  Product;   // Chess
+    + getProduct1();  // ChessBoard
+    + getProduct2();  // ChessPeices
+    + buildProduct(); // Chess 
+
+- FactoryB  // ScrabbleFactory
+  Product;
+    + getProduct1();  // ScrabbleBoard
+    + getProduct2();  // ScrabblePieces
+    + buildProduct(); // Scrabble
+
+- abstractProduct; // Game
+  Product1;  // Board  
+  Product2;  // Pieces
+
+- ProductA;  // Chess
+  ProductA1; // ChessBoard
+  ProductA2; // ChessPieces
+
+- ProductB;  // Scrabble
+  ProductB1; // ScrabbleBoard
+  ProductB2; // ScrabblePieces
 ```
 
 ```C++
