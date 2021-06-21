@@ -10,7 +10,7 @@ _Responsible for efficent object creation mechanisms which increase the flexibil
 
 **1. Factory Method (Virtual Constructor)**
 
-Simply put its a method that creates an object. 
+_Simply put its a method that creates an object._ 
 ```C++
 class Creator{
 public: 
@@ -27,7 +27,9 @@ Product* Creator::create(ProductId){
 }
 ```
 
-2. Abstract Factory
+### 2. Abstract Factory (Kit)
+_Enables production of families of related objects without specifying their concrete classes._
+
 3. Prototype
 4. Builder + Director
 5. Singleton
