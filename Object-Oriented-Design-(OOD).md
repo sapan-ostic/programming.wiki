@@ -1,5 +1,10 @@
 [Plymorphism](https://github.com/sapan-ostic/programming/wiki/OOPS:-Polymorphism) < [Home](https://github.com/sapan-ostic/programming/wiki) >
 
+Awesome References: 
+1. [Bible: Design Patterns: Elements of Reusable Object-Oriented Software](https://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612)
+2. [Examples in C++ by CppNuts](https://www.youtube.com/watch?v=XyNWEWUSa5E&list=PLk6CEY9XxSICj0AH6rZe5ShAQXnosx3Lg)
+3. [Explanation by Smok](https://www.youtube.com/playlist?list=PLO6785UZapFX5bO4ZZSO7Unn2uOTNFqfQ)
+
 ### Types of Design Pattern:
 1. Creational Design Pattern
 2. Structural Design Pattern
