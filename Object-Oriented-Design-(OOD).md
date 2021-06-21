@@ -12,7 +12,22 @@ _Responsible for efficent object creation mechanisms which increase the flexibil
 _Simply put its a method that creates an object._ 
 
 ```C++
-class Creator{
+class Product{
+public:
+   // some virtual operation for product
+};
+
+class ProductA : public Product{
+public:
+   // some override operation for product
+};
+
+class ProductB : public Product{
+public:
+   // some override operation for product
+};
+
+class Factory{
 public: 
    virtual Product* create(ProductId);
 };
@@ -20,11 +35,15 @@ public:
 Product* Creator::create(ProductId){
    Product* p{nullptr};
    if(ProductId==1)
-      p = new Product1();
+      p = new ProductA();
    if(ProductId==2)
-      p = new Product2();
+      p = new ProductB();
    return p;
 }
+
+// in main()
+Factory f;
+f.createProduct(id);
 ```
 
 ### 2. Abstract Factory (Kit)
