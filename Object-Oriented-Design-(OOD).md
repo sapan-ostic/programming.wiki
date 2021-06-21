@@ -32,7 +32,7 @@ public:
    virtual Product* create(ProductId);
 };
 
-Product* Creator::create(ProductId){
+Product* Factory::create(ProductId){
    Product* p{nullptr};
    if(ProductId==1)
       p = new ProductA();
@@ -42,15 +42,17 @@ Product* Creator::create(ProductId){
 }
 
 // in main()
-Factory f;
-f.createProduct(id);
+Factory* f = new Factory();
+Product* p = f->createProduct(id);
+// Do something with product
+delete f, p;
 ```
 
 ### 2. Abstract Factory (Kit)
 _Enables production of families of related objects without specifying their concrete classes._
 
 Suppose here, we have multiple combination of products coming from multiple factories. We can abstract the products together and also the factory.
-```
+```xml
 - abstractFactory()
 -- FactoryA();  // ChessFactory
 ----ProductA1();  // ChessBoard
