@@ -8,21 +8,6 @@ Binary Tree is a tree structure with only two children (branches).
 **/
 
 class Node{
-public: 
-   double data;
-   Node* leftNode;
-   Node* rightNode;
-}
-```
-Above is the basic structure for a binary tree node. A Full scaled version is: 
-```C++
-/**
-       Head 
-       /  \
-    left  right
-**/
-
-class Node{
 private: 
     Node(double data_)
 
