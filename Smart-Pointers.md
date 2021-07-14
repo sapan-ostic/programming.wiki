@@ -30,9 +30,44 @@ class unique_ptr{
    }
 };
 ```
+4. Unique Pointer is movable, more precisely _move-only_ meaning that the move constructor nulls out the source pointer.
+5. Specialization for array types
+```C++
+template<class T>
+class unique_ptr<T[]> {
+   T* p_ = nullptr;
+   ~unique_ptr(){
+      delete [] p_;
+   }
+};
+```
+
 
 ### Shared Pointers
 1. 
 
 ### Weak Pointers
 1. 
+
+## Advanced Discussion
+### 1. Unique Pointers
+1. Custom Deleters
+`unique_ptr` is always a templte of two parameters. The deleter is defaulted as `std::default_delete<T>` class.
+```C++
+template<class T, class Deleter = std::default_delete<T>>
+class unique_ptr {
+   T* p_ = nullptr;
+   Deleter d_; // created an object to call deleter method
+
+   ~unique_ptr(){
+      if(p_) d_(p_);
+   }
+};
+
+template<class T>
+struct default_delete{
+   void operator()(T* p) const { // operator () is overloaded
+      delete p; 
+   }
+};
+``` 
