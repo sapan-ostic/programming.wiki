@@ -71,3 +71,18 @@ struct default_delete{
    }
 };
 ``` 
+2. Custom deleter can be very useful.
+```C++
+// Here the deleter function closes a file. 
+struct FileCloser{
+   void operator()(FILE *fp) const {
+      assert(fp != nullptr);
+      fclose(fp);
+   }
+};
+
+FILE *fp = fopen("input.txt", "r");
+std::unique_ptr<FILE, FileCloser> uptr(fp);
+```
+So when `uptr` is deallocated, the file is closed during destruction. Sweet!
+
