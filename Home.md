@@ -18,8 +18,7 @@
    2. [Algorithms](https://github.com/sapan-ostic/programming/wiki/STL:-Algorithms)
    3. [Maps](https://github.com/sapan-ostic/programming/wiki/Maps-(Associative-Containers))
 
-### OOPS
-[OOP](https://github.com/sapan-ostic/programming/wiki/OOPS)
+### [OOPS](https://github.com/sapan-ostic/programming/wiki/OOPS)
    1. [Basics](https://github.com/sapan-ostic/programming/wiki/OOPS:-Basics)
    2. [Inheritance](https://github.com/sapan-ostic/programming/wiki/OOP:-Inheritence)
    3. [Polymorphism](https://github.com/sapan-ostic/programming/wiki/OOPS:-Polymorphism)
