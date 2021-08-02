@@ -14,9 +14,10 @@
 
 ### STL
    1. [STL Basics](https://github.com/sapan-ostic/programming/wiki/STL)
-   1. [Generic Programming](https://github.com/sapan-ostic/programming/wiki/STL:-Generic-Programming)
-   2. [Algorithms](https://github.com/sapan-ostic/programming/wiki/STL:-Algorithms)
-   3. [Maps](https://github.com/sapan-ostic/programming/wiki/Maps-(Associative-Containers))
+   2. [Generic Programming](https://github.com/sapan-ostic/programming/wiki/STL:-Generic-Programming)
+   3. [Algorithms](https://github.com/sapan-ostic/programming/wiki/STL:-Algorithms)
+   4. [Maps](https://github.com/sapan-ostic/programming/wiki/Maps-(Associative-Containers))
+   5. [Stacks](https://github.com/sapan-ostic/programming/wiki/STL:-Stacks)
 
 ### [OOPS](https://github.com/sapan-ostic/programming/wiki/OOPS)
    1. [Basics](https://github.com/sapan-ostic/programming/wiki/OOPS:-Basics)
