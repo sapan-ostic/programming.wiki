@@ -37,3 +37,21 @@ int* g(){
 int *p = g(); // address has garbage now
 ```
 
+## Reference
+1. A reference is an alias for an already existing variable. Once a reference is initialized to a variable, it cannot be changed to refer to another variable. Hence, a reference is similar to a const pointer.
+
+### Key Differences between a pointer and reference:
+1. A pointer can be initialized to any value anytime after it is declared. A reference must be initialized when is declared.
+```C++
+int a = 5;
+int b = 10;
+int* p = &a;
+p = &b;
+int &ref= a; // cannot be changed now. 
+```
+2. A pointer can be assigned a NULL. Reference cannot be null.
+3. A pointer can be changed to point to some other variable of same type but a reference cannot be.
+
+
+### Key References: 
+1. [https://www.educative.io/edpresso/differences-between-pointers-and-references-in-cpp](https://www.educative.io/edpresso/differences-between-pointers-and-references-in-cpp)
