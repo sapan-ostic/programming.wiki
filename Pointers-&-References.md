@@ -1,4 +1,4 @@
-### Back to Basics
+## Pointer
 
 1. Pointer objects hold address of the another object. 
 2. A pointer type include the type of object that the pointer is pointing to.
@@ -39,8 +39,20 @@ int *p = g(); // address has garbage now
 
 ## Reference
 1. A reference is an alias for an already existing variable. Once a reference is initialized to a variable, it cannot be changed to refer to another variable. Hence, a reference is similar to a const pointer.
+2. Thus, when a variable is passed by reference, its alias is created on the same memory location and both the variable and its alias can be modified inside the function.
+```C++
+#define log(x) std::cout << x << std::endl;
+void foo(int val){
+   val++;
+   log(&val); // 100
+}
 
-### Key Differences between a pointer and reference:
+int a = 10;
+int* p = &a; // 100
+foo(a); // a = 21 
+```
+
+## Key Differences between a pointer and reference:
 1. A pointer can be initialized to any value anytime after it is declared. A reference must be initialized when is declared.
 ```C++
 int a = 5;
@@ -51,6 +63,14 @@ int &ref= a; // cannot be changed now.
 ```
 2. A pointer can be assigned a NULL. Reference cannot be null.
 3. A pointer can be changed to point to some other variable of same type but a reference cannot be.
+
+## Passing by Reference Vs By Pointer
+``` 
+
+
+```
+
+
 
 ### Key References: 
 1. [https://www.educative.io/edpresso/differences-between-pointers-and-references-in-cpp](https://www.educative.io/edpresso/differences-between-pointers-and-references-in-cpp)
