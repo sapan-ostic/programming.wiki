@@ -15,9 +15,10 @@ int m = *ptr; // m stores the value ptr points to (6)
 ```
 
 ### Pointer and Object lifetimes
-1. Pointer and the object its pointing may have different lifetimes.
+1. Pointer and the object its pointing may have different lifetimes. As in below, the scope of `val` is limited to only the foo function.
 ```C++
 void foo(int* s){
+   int val = *s; // 10
    // address of s: 200
 }
 int data = 10;
