@@ -52,7 +52,6 @@ int &ref= a; // cannot be changed now.
 2. A pointer can be assigned a NULL. Reference cannot be null.
 3. A pointer can be changed to point to some other variable of same type but a reference cannot be.
 
-
 ### Key References: 
 1. [https://www.educative.io/edpresso/differences-between-pointers-and-references-in-cpp](https://www.educative.io/edpresso/differences-between-pointers-and-references-in-cpp)
 2. [YT: What is the Difference Between a Pointer and a Reference C++](https://www.youtube.com/watch?v=sxHng1iufQE)
