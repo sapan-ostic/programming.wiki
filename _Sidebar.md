@@ -8,15 +8,16 @@
 8.  [Strings](https://github.com/sapan-ostic/programming/wiki/Strings)
     1.  [C Style Strings](https://github.com/sapan-ostic/programming/wiki/C-Style-Strings)
     2.  [C++ Strings](https://github.com/sapan-ostic/programming/wiki/std::Strings)
-9.  [Pointers](https://github.com/sapan-ostic/programming/wiki/Pointers)
+9.  [Pointers and References](https://github.com/sapan-ostic/programming/wiki/Pointers)
 10. [Smart Pointers](https://github.com/sapan-ostic/programming/wiki/Smart-Pointers)
 11. [Template](https://github.com/sapan-ostic/programming/wiki/Template)
 
 ### STL
    1. [STL Basics](https://github.com/sapan-ostic/programming/wiki/STL)
-   1. [Generic Programming](https://github.com/sapan-ostic/programming/wiki/STL:-Generic-Programming)
-   2. [Algorithms](https://github.com/sapan-ostic/programming/wiki/STL:-Algorithms)
-   3. [Maps](https://github.com/sapan-ostic/programming/wiki/Maps-(Associative-Containers))
+   2. [Generic Programming](https://github.com/sapan-ostic/programming/wiki/STL:-Generic-Programming)
+   3. [Algorithms](https://github.com/sapan-ostic/programming/wiki/STL:-Algorithms)
+   4. [Maps](https://github.com/sapan-ostic/programming/wiki/Maps-(Associative-Containers))
+   5. [Stacks](https://github.com/sapan-ostic/programming/wiki/STL:-Stacks)
 
 ### [OOPS](https://github.com/sapan-ostic/programming/wiki/OOPS)
    1. [Basics](https://github.com/sapan-ostic/programming/wiki/OOPS:-Basics)
