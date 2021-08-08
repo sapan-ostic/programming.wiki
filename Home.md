@@ -8,7 +8,7 @@
 8.  [Strings](https://github.com/sapan-ostic/programming/wiki/Strings)
     1.  [C Style Strings](https://github.com/sapan-ostic/programming/wiki/C-Style-Strings)
     2.  [C++ Strings](https://github.com/sapan-ostic/programming/wiki/std::Strings)
-9.  [Pointers](https://github.com/sapan-ostic/programming/wiki/Pointers)
+9.  [Pointers and References](https://github.com/sapan-ostic/programming/wiki/Pointers)
 10. [Smart Pointers](https://github.com/sapan-ostic/programming/wiki/Smart-Pointers)
 11. [Template](https://github.com/sapan-ostic/programming/wiki/Template)
 
