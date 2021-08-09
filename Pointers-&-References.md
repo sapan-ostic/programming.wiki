@@ -47,7 +47,23 @@ ptr = &b;
 // *ptr = 30; // Error
 ```
 
-2. 
+2. Pointers can be const:
+```C++
+int a = 10;
+int* const ptr = &a;
+log(*ptr);
+
+int b = 20; 
+a = b;
+log(*ptr);
+
+// ptr = &b; // Error, ptr can only point to a
+```
+
+3. It can be both. Neither a can change nor ptr. 
+```C++
+const int* const ptr = &a; 
+```
 
 ## Reference
 1. A reference is an alias for an already existing variable. Once a reference is initialized to a variable, it cannot be changed to refer to another variable. Hence, a reference is similar to a const pointer.
