@@ -26,3 +26,19 @@ for (int i {0}; i<size; ++i){
 3. Raw modifications possible with new and delete. 
 4. Allocation is slower than stack allocation.
 5. Can be as large as RAM (8 GB, 16 GB ...)
+6. Memory is not freed automatically.
+```C++
+int size = 2;
+int* ptr = nullptr;
+{
+  ptr = new int[size];
+  ptr[0] = 42;
+  ptr[1] = 13;
+} // End of Scope does not free heap memory!
+// Correct access, variable still in memory
+for(int i{0}; i<size; ++i){
+   printf("&d", ptr[i]);
+} 
+
+delete[] ptr; // Free memory
+```
