@@ -37,6 +37,18 @@ int* g(){
 int *p = g(); // address has garbage now
 ```
 
+### Const with pointers
+1. Pointers can point to const variable. Note, `a` here is not a const by itself. But `ptr`cannot change the object its pointing to. Though it can point to some other object. 
+```C++
+int a = 10;
+int b = 10;
+const int* ptr = &a;
+ptr = &b;
+// *ptr = 30; // Error
+```
+
+2. 
+
 ## Reference
 1. A reference is an alias for an already existing variable. Once a reference is initialized to a variable, it cannot be changed to refer to another variable. Hence, a reference is similar to a const pointer.
 2. Thus, when a variable is passed by reference, its alias is created on the same memory location and both the variable and its alias can be modified inside the function.
