@@ -44,5 +44,5 @@ delete[] ptr; // Free memory
 ```
 
 ### References:
-1. [CPP-07 Modern C++: Pointers, const with pointers, Stack and Heap, Memory leaks (2018, Igor)] (https://www.youtube.com/watch?v=WxU5e2GKfqc)
+1. [CPP-07 Modern C++: Pointers, const with pointers, Stack and Heap, Memory leaks (2018, Igor)](https://www.youtube.com/watch?v=WxU5e2GKfqc)
 2. [Static Vs Dynamic Memory Allocation](https://www.geeksforgeeks.org/difference-between-static-and-dynamic-memory-allocation-in-c/)
