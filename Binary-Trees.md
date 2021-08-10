@@ -24,8 +24,9 @@ public:
 
 ### Traversal
 1. Pre-Order Traversal
-
+```
 Root -> LeftNode -> RightNode
+```
 ```C++
 void PreOrder(Node* root){
    
@@ -34,13 +35,14 @@ void PreOrder(Node* root){
 ```
 
 2. In-Order Traversal
-
+```
 LeftNode -> Root -> RightNode
+```
 
 3. Post-Order Traversal
-
+```
 LeftNode -> RightNode -> Root
-
+```
 
 
 ### References:
