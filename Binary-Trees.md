@@ -26,9 +26,17 @@ public:
 1. Pre-Order Traversal
 ```C++
 // Root -> LeftNode -> RightNode
-void PreOrder(Node* root){
-   
-
+void PreOrder(Node* root, vector<int>& list){
+    if(!node){
+        return;
+    }    
+    list.push_back(node->val);
+    if (node->left){
+        PreOrder(node->left, list);
+    }
+    if (node->right){
+        PreOrder(node->right, list);
+    }    
 }
 ```
 
