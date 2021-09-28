@@ -40,14 +40,14 @@ void PreOrder(Node* node, vector<int>& list){
 }
 ```
 
-2. In-Order Traversal
-```C++
-// LeftNode -> Root -> RightNode
-```
-
-3. Post-Order Traversal
+2. Post-Order Traversal
 ```C++
 LeftNode -> RightNode -> Root
+```
+
+3. In-Order Traversal
+```C++
+// LeftNode -> Root -> RightNode
 ```
 
 
