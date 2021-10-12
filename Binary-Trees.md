@@ -43,6 +43,11 @@ void PreOrder(Node* node, vector<int>& list){
 2. Post-Order Traversal
 ```C++
 // LeftNode -> RightNode -> Root
+```
+
+3. In-Order Traversal
+```C++
+// LeftNode -> Root -> RightNode
     vector<int> inorderTraversal(TreeNode* root) {
         vector<int> list;
         if (!root){
@@ -62,11 +67,6 @@ void PreOrder(Node* node, vector<int>& list){
         }
         return list;
     }
-```
-
-3. In-Order Traversal
-```C++
-// LeftNode -> Root -> RightNode
 ```
 
 
