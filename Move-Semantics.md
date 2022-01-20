@@ -10,11 +10,92 @@ int GetValue(){ return 10;}
 
 int main(){
    int i = GetValue();
-   int a = i;
+   GetValue() = 5; // Error: expression must be a modifiable l-value
 }
 ```
 Here, `i` & `a` are l-values and function `GetValue()` returns a r-value. 
 
+## l-value reference & r-value reference
+```C++
+// Returns a l-value reference.
+int& GetValue(){ 
+   static int value = 10;
+   return value;
+}
 
- 
+int main(){
+   int i = GetValue();
+   GetValue() = 5; // valid expression 
+}
+```
+## Notes:
+1. We cannot have an l-value reference of an r-value. L-value reference can be taken only from l-value. 
+```C++
+void SetValue(int value){
+
+}
+
+// Expecting a reference
+void SetValueUsingReference(int& value){
+
+}
+
+int main(){
+   int i = 10;
+   SetValue(i);  // l-value
+   SetValue(10); // r-value
+   SetValueUsingReference(10); // Error: initial value to a non-const must be an lvalue
+}
+```
+2. Const l-value references can have r-values. 
+```C++
+int& i = 10;       // Error: l-value reference can have only lvalues
+const int& j = 10; // Valid
+```
+So a way to pass both values to a function is by passing a const reference to the function.
+```C++
+void SetValue(const int& value){}
+
+int main(){
+   int i = 10;
+   SetValue(i);
+   SetValue(10);
+}
+
+3. Example with string
+```C++
+void PrintName(std::string& name){
+   std::cout << name << std::endl;
+}
+
+int main(){
+   std::string firstName = "Sapan";
+   std::string lastName = "Agrawal";
+   std::string fullName = firstName + lastName; // rhs is r-value, as it is evaluated and stored temporarily
+
+   PrintName(fullName); // Valid
+   PrintName(firstName + lastName); // invalid, so better use const ref in the function input
+}
+```
+4. R-value reference
+We can strictly enforce a function to take an rvalue by using `&&` symbol.
+```C++
+void SetValue(int&& value){}
+
+int main(){
+    int i = 10;
+    SetValue(i); // Error: an rvalue reference cannot be bound to an lvalue
+    SetValue(10);
+}
+```
+
+### Summary:
+1. Pass by lvalue only: ```void SetValue(int& value)
+2. Pass by rvalue only: ```void SetValue(int&& value)
+3. Pass by both value:  ```void SetValue(const int& value)
+
+  
+
+
+
 
