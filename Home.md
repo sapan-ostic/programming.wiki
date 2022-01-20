@@ -12,6 +12,7 @@
 10. [Smart Pointers](https://github.com/sapan-ostic/programming/wiki/Smart-Pointers)
 11. [Template](https://github.com/sapan-ostic/programming/wiki/Template)
 12. [Heap Vs Stack](https://github.com/sapan-ostic/programming/wiki/Heap-Vs-Stack)
+13. [Move Semantics](https://github.com/sapan-ostic/programming/wiki/Move-Semantics)
 
 ### STL
    1. [STL Basics](https://github.com/sapan-ostic/programming/wiki/STL)
