@@ -61,7 +61,7 @@ int main(){
    SetValue(i);
    SetValue(10);
 }
-
+```
 3. Example with string
 ```C++
 void PrintName(std::string& name){
