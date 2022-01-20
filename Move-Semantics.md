@@ -88,13 +88,25 @@ int main(){
     SetValue(10);
 }
 ```
+5. If functions are overloaded, r-value reference is chosen over function accepting both values.
+```C++
+PrintName(std::string& name){std::cout << "[lvalue ]" << name <<std::endl;}
+PrintName(std::string&& name){std::cout << "[rvalue ]" << name <<std::endl;}
+PrintName(const std::string& name){std::cout << "[value ]" << name <<std::endl;}
+
+void main(){
+   std::string name = "Sapan";
+   PrintName(name);    // 
+   Print("Sapan");
+
+}
+```
 
 ### Summary:
 1. Pass by lvalue only: ```void SetValue(int& value)```
 2. Pass by rvalue only: ```void SetValue(int&& value)```
 3. Pass by both value:  ```void SetValue(const int& value)```
-
-  
+4. If functions are overloaded, r-value & l-value reference functions are chosen over function accepting both values.   
 
 
 
