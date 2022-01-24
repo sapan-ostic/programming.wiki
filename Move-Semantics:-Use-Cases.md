@@ -66,15 +66,13 @@ String(String&& other){
     size_ = other.size_;
     data_ = other.data_;
 }
-
+```
 Also creating a move constructor for Entity class,
 ```C++
 // R-value reference constructor
 Entity (String&& other)
     :name_(other){
 }
-
-```
 ```
 
     
