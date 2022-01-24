@@ -1,4 +1,4 @@
-1. [l-value-&-r-value]](https://github.com/sapan-ostic/programming/wiki/l-value-&-r-value)
+1. [l-value-&-r-value](https://github.com/sapan-ostic/programming/wiki/l-value-&-r-value)
 2. [std::move](https://github.com/sapan-ostic/programming/wiki/std::move)
 3. [Applications]
 
