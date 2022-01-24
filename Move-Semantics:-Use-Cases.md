@@ -73,7 +73,7 @@ Also creating a move constructor for Entity class,
 ```C++
 // R-value reference constructor
 Entity (String&& other)
-    :name_(other){
+    :name_(std::move(other)){
 }
 ```
 
