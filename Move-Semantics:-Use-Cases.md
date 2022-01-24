@@ -65,6 +65,8 @@ String(String&& other){
     printf("Moved!");
     size_ = other.size_;
     data_ = other.data_;
+    other.data_ = nullptr;
+    other.size_ = 0;
 }
 ```
 Also creating a move constructor for Entity class,
