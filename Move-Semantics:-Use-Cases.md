@@ -77,4 +77,7 @@ Entity (String&& other)
 }
 ```
 
-    
+### 2. Move Assignment
+We use move constructor to create an object and move a value to it. What if we just want to move an entity into already existing object.
+
+
