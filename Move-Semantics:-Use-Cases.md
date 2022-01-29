@@ -78,6 +78,23 @@ Entity (String&& other)
 ```
 
 ### 2. Move Assignment
-We use move constructor to create an object and move a value to it. What if we just want to move an entity into already existing object.
+We use move constructor to create an object and move a value to it. What if we just want to move an entity into already existing object. For that purpose we need move assignment.
+```C++
+String& operator=(String&& other) noexcept {
+   // Check if we are moving the same data, if yes do nothing
+   if (this != &other){
+      delete [] data_;
+      size_ = other.size_;
+      data_ = other.data_;
+      other.size_ = 0;
+      other.data_ = nullptr;
+   }
+} 
+
+// main()
+   string apple = "Apple";
+   string fruit = std::move("Mango"); // move constructor
+   fruit = std::move(apple); // move assignment, fruit = "apple", apple = null
+```
 
 
