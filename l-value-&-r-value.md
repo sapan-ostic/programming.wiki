@@ -103,6 +103,8 @@ void main(){
 ```
 
 ### Summary:
+1. l-value has name. r-value does not have a name.
+2. 
 1. Pass by lvalue only: ```void SetValue(int& value)```
 2. Pass by rvalue only: ```void SetValue(int&& value)```
 3. Pass by both value:  ```void SetValue(const int& value)```
