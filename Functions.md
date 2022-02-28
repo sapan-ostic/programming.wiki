@@ -77,4 +77,13 @@ int function(){
    static_var = 2*static_var; // 200 on first visit, 400 on second visit 
 }
 ```
+### 5. Function Pointers
+1. Pointer that holds the address of the function.
+2. Type is same as the signature of the function (return type & arguments)
+```C++
+<ret> (*fnptr)(args) = &Function
+int (*PtrAdd)(int, int) = &Add; // int Add(int, int)
+```
+3. Can be used indirectly to invoke the function even if the function name is not known.
+4. Used by algorithms and classes for customization. 
 
