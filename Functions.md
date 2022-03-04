@@ -1,4 +1,4 @@
-## Summary:
+### Glossary:
 1. [Prototyping](#1-Prototyping)
 2. [Default-Parameters](#2-Default-Parameters)
 3. [Pass array to the function](#3-Pass-array-to-the-function)
