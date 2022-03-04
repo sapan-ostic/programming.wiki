@@ -53,7 +53,7 @@ void say_hello(int temp, int N ){
 }
 ```
 
-### 4. Function Overloading
+### 3. Function Overloading
 Functions can have same name but must have different signature. The function signature is different if:
 1. Number of arguments are different
 2. type of arguments are different
@@ -61,7 +61,7 @@ Functions can have same name but must have different signature. The function sig
 
 Note: Function overloading is resolved at compile-time (static polymorphism). The overloaded functions are identified by **Name Mangling** algorithm. Also, functions cannot be overloaded alone with return types. 
 
-### 3. Pass array to the function
+### 4. Pass array to the function
 **By Value:**
 ```c++
 Definition: void function(int arr[])
@@ -74,7 +74,7 @@ Definition: void function(int *arr)
 call: function(arr)
 ```
 
-### 4. Scope
+### 5. Scope
 global variable: accessible everywhere.
 local variable: accessible only within scope.
 static variable: Holds its value in the scope  
@@ -99,7 +99,7 @@ int function(){
    static_var = 2*static_var; // 200 on first visit, 400 on second visit 
 }
 ```
-### 5. Function Pointers
+### 6. Function Pointers
 1. Pointer that holds the address of the function.
 2. Type is same as the signature of the function (return type & arguments)
 ```C++
