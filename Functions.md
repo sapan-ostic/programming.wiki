@@ -5,6 +5,7 @@
 4. [Pass array to the function](#4-Pass-array-to-the-function)
 5. [Scope](#5-Scope)
 6. [Function Pointers](#6-Function-Pointers)
+7. [Optional Function Parameters](#7-Optional-Function-Parameters)
 
 Some Notes: 
 1. Use `return void` to terminate function while returning no value.
@@ -108,4 +109,6 @@ int (*PtrAdd)(int, int) = &Add; // int Add(int, int)
 ```
 3. Can be used indirectly to invoke the function even if the function name is not known.
 4. Used by algorithms and classes for customization. 
+
+### 7. Optional Function Parameters
 
