@@ -133,5 +133,6 @@ Note: As inlines, replace the function call with the function body, the overhead
 int a = 5;
 Square(a + 1) // gives 5 + 1 * 5 + 1 = 11
 ``` 
+<img src="https://user-images.githubusercontent.com/19823091/156749038-c4bd0cf1-761a-49bc-9a3b-d780a2d3c43f.png" width="500">
 
 **d. `noexcept`**
