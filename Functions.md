@@ -3,7 +3,7 @@
 2. [Default-Parameters](#2-Default-Parameters)
 3. [Pass array to the function](#3-Pass-array-to-the-function)
 4. [Scope](#4-Scope)
-4. [Function Pointers](#4-Function-Pointers)
+4. [Function Pointers](#5-Function-Pointers)
 
 <h3 id="Prototyping">1. Prototyping</h3>
 
