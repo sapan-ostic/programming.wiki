@@ -1,6 +1,11 @@
-# Functions
+## Summary:
+1. [Prototyping](#1-Prototyping)
+2. [Default-Parameters](#2-Default-Parameters)
+3. [Pass array to the function](#3-Pass-array-to-the-function)
+4. [Scope](#4-Scope)
+4. [Function Pointers](#4-Function-Pointers)
 
-### 1. Prototyping
+<h3 id="Prototyping">1. Prototyping</h3>
 
 ``` c++
 # include<iostream>
@@ -16,7 +21,7 @@ void say_hello(){
 }
 ```
 
-### 2. Default Parameters 
+<h3 id="Default-Parameters">2. Default Parameters</h3>
 The default parameters must be defined in the prototype only.
 
 ```c++
@@ -39,6 +44,7 @@ void say_hello(int temp, int N ){
     }
 }
 ```
+
 ### 3. Pass array to the function
 **By Value:** 
 ```c++
