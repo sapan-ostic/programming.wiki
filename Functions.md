@@ -57,9 +57,8 @@ Functions can have same name but must have different signature. The function sig
 1. Number of arguments are different
 2. type of arguments are different
 3. `const` pointer/reference are used against non-constant  
-4. return types are different
 
-Note: Function overloading is resolved at compile-time (static polymorphism). The overloaded functions are identified by **Name Mangling** algorithm. 
+Note: Function overloading is resolved at compile-time (static polymorphism). The overloaded functions are identified by **Name Mangling** algorithm. Also, functions cannot be overloaded alone with return types. 
 
 ### 3. Pass array to the function
 **By Value:** 
