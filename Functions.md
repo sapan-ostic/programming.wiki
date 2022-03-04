@@ -9,14 +9,15 @@
 
 ``` c++
 # include<iostream>
-void say_hello();
+void say_hello(); // Function Prototype
 
 int main(){
 	say_hello();
 	return 0;
 }
 
-void say_hello(){
+// Function definition
+void say_hello(){ 
 	std::cout<< "Hello ";
 }
 ```
