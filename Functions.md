@@ -1,14 +1,19 @@
 ### Glossary:
 1. [Prototyping](#1-Prototyping)
 2. [Default-Parameters](#2-Default-Parameters)
-3. [Pass array to the function](#3-Pass-array-to-the-function)
-4. [Scope](#4-Scope)
-4. [Function Pointers](#5-Function-Pointers)
+3. [Function Overloading](#3-Function-Overloading)
+4. [Pass array to the function](#4-Pass-array-to-the-function)
+5. [Scope](#5-Scope)
+6. [Function Pointers](#6-Function-Pointers)
+
+Some Notes: 
+1. Use `return void` to terminate function while returning no value.
+2. `auto` is a valid return type that instructs the compiler to infer the type from the return statement. 
+   
 
 <h3 id="Prototyping">1. Prototyping</h3>
-
 ``` c++
-# include<iostream>
+#include <iostream>
 void say_hello(); // Function Prototype
 
 int main(){
@@ -22,6 +27,7 @@ void say_hello(){
 }
 ```
 
+
 <h3 id="Default-Parameters">2. Default Parameters</h3>
 The default parameters must be defined in the prototype only.
 
@@ -32,7 +38,7 @@ The default parameters must be defined in the prototype only.
 void say_hello(int, int N = 2);
 
 int main(){
-	std::vector<int> numbers_list;
+    std::vector<int> numbers_list;
 	
     // example 1: Print Hello multiple time default 2
     say_hello(0);
@@ -46,17 +52,26 @@ void say_hello(int temp, int N ){
 }
 ```
 
+### 4. Function Overloading
+Functions can have same name but must have different signature. The function signature is different if:
+1. Number of arguments are different
+2. type of arguments are different
+3. `const` pointer/reference are used against non-constant  
+4. return types are different
+
+Note: Function overloading is resolved at compile-time (static polymorphism). The overloaded functions are identified by **Name Mangling** algorithm. 
+
 ### 3. Pass array to the function
 **By Value:** 
 ```c++
 Definition: void function(int arr[])
-use: function(arr)
+call: function(arr)
 ```
 
 **By Reference:** 
 ```c++
 Definition: void function(int *arr)
-use: function(arr)
+call: function(arr)
 ```
 
 ### 4. Scope
