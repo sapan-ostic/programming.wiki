@@ -117,6 +117,21 @@ constexpr float Distance(Point2D a, Point2D b){
     return math::sqrt((a.x-b.x)^2 + (a.y-b.y)^2);
 }
 ```
-Note: As `Distance()` is computed during compile time, the arguments to the function must not be run-time dependent and must be fully defined during compile time. 
+**Note**: As `Distance()` is computed during compile time, the arguments to the function must not be run-time dependent and must be fully defined during compile time. Like statements using for loops are executed at runtime. So, for-loops cannot be used in `constexpr` functions. 
  
- 
+b. Linkage specifications `extern` or `static`
+
+c. `inline`, which instructs the compiler to replace every call to the function with the function code itself. Inlining can help performance in scenarios where a function executes quickly and is invoked repeatedly in a performance-critical section of code.
+```C++
+inline int Square(int x){
+   return x*x;
+}
+```
+Note: As inlines, replace the function call with the function body, the overhead in assigning arguments, function local variables, return variables are avoided. Also, inline functions are less prone to errors compared to Macros. 
+```C++
+#define Square(x) x*x
+int a = 5;
+Square(a + 1) // gives 5 + 1 * 5 + 1 = 11
+``` 
+
+d. `noexcept`
