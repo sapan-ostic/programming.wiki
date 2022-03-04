@@ -12,6 +12,7 @@ Some Notes:
    
 
 <h3 id="Prototyping">1. Prototyping</h3>
+
 ``` c++
 #include <iostream>
 void say_hello(); // Function Prototype
@@ -61,7 +62,7 @@ Functions can have same name but must have different signature. The function sig
 Note: Function overloading is resolved at compile-time (static polymorphism). The overloaded functions are identified by **Name Mangling** algorithm. Also, functions cannot be overloaded alone with return types. 
 
 ### 3. Pass array to the function
-**By Value:** 
+**By Value:**
 ```c++
 Definition: void function(int arr[])
 call: function(arr)
