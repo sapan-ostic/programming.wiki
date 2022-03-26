@@ -18,6 +18,8 @@ Here, the function takes in the input of type T which is deduced during the comp
 
 Argument deduction can overwritten by specifying the type as shown above.
 
+**Explicit Instantiation: ** User explicitly 
+
 ### Definition 
 ```C++
 #include<iostream>
