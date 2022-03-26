@@ -8,11 +8,15 @@ T minimum(const T& lhs, const T& rhs)
     return lhs < rhs ? lhs : rhs;
 }
 
-// int min = minimum(4,5);
+minimum(4,5); // int
+minimum(4.5, 5.0); // double
+minimum<int>(4.5, 8.0); // int
 ```
 Here, the function takes in the input of type T which is deduced during the compile time as specified by the user. As shown in example, T takes the type int. Hence, the all the arguments and return variables take type int in the above example.
 
 `T` is the template parameter, the **`typename`** keyword says that this parameter is a placeholder for the type. When the function is called, the compiler will replace every instance of `T` with the concrete type argument that is either specified by the user or deduced by the compiler, process known as *template argument deduction*. After which the compiler generates a class or function from a template through process known as *template instantiation*; `minimum<int>` is an instantiation of the template `minimum<T>`.
+
+Argument deduction can overwritten by specifying the type as shown above.
 
 ### Definition 
 ```C++
