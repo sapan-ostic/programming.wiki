@@ -2,8 +2,8 @@ Template creates block of code replacing the template variable with the used dat
 
 Example: 
 ```C++
-template <typename T>
-T minimum(const T& lhs, const T& rhs)
+template <typename T> // (a) Base Template
+T minimum(T lhs, T rhs)
 {
     return lhs < rhs ? lhs : rhs;
 }
@@ -18,7 +18,29 @@ Here, the function takes in the input of type T which is deduced during the comp
 
 Argument deduction can overwritten by specifying the type as shown above.
 
-**Explicit Instantiation: ** User explicitly 
+**Template Overloading:** You can overload the templates as you do for the functions.
+```C++
+template<typename T> T* minimum(T*x, T*y); // (b) Overloaded template
+minimum(&x, &y);
+```
+Overloaded template take higher precedence over the base template when parameter type is matched as shown in example above. 
+
+**Explicit Instantiation:** User can create an instantiation of a templated class or function without actually using it in their code. 
+```C++
+template char Max(char x, char y);
+```
+
+**Explicit Specialization:** With a function template, user can define special behavior for a specific type by providing an explicit specialization (override) of the function template for that type.
+```C++
+template <> const char *Max(const char *x, const char *y) {
+  std::cout << __PRETTY_FUNCTION__ << std::endl;
+  return strcmp(x, y) > 0 ? x : y;
+}
+```
+**Why use explicit specialization when you can overload the function for that specific type ??**
+
+Yes, avoid using template specialization. Implement base template which generalizes as much as possible and implement the non-template function for the specific data type as it would be preferred over any template implementation whenever data type is matched. [Complete Blog: Herb Sutter](http://www.gotw.ca/publications/mill17.htm)
+
 
 ### Definition 
 ```C++
