@@ -41,6 +41,16 @@ template <> const char *Max(const char *x, const char *y) {
 
 Yes, avoid using template specialization. Implement base template which generalizes as much as possible and implement the non-template function for the specific data type as it would be preferred over any template implementation whenever data type is matched. [Complete Blog: Herb Sutter](http://www.gotw.ca/publications/mill17.htm)
 
+**Non-type template arguments:** We can specify the constants arguments in template as:
+```C++
+template <int size>
+void Print() {
+  char buffer[size];
+  std::cout << size << std::endl;
+}
+Print<3>(); // Creates char array of size 3
+```
+Here, the argument passed to the template function must be constant or constant expression that can be computed at the compile time.
 
 ### Definition 
 ```C++
