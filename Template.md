@@ -51,7 +51,7 @@ void Print() {
 Print<3>(); // Creates char array of size 3
 ```
 Here, the argument passed to the template function must be constant or constant expression that can be computed at the compile time.
-For example, you can provide a constant integral value to specify the length of an array, as with this example that is similar to the std::array class in the Standard Library [see array::being()](). A similar example is:  
+For example, you can provide a constant integral value to specify the length of an array, as with this example that is similar to the std::array class in the Standard Library [see std::being()](). A similar example is:  
 ```C++
 template<typename T, int size>
 void Print(T (&arr)[size]){
