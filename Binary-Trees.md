@@ -23,6 +23,21 @@ public:
 ```
 
 ### Traversal
+```C++
+/**
+ * Traversals in Binary Tree
+ *                1
+ *              /   \
+ *             2     3
+ *            / \   / \
+ *           4   N N   5
+ * 
+ * 1. Levelwise Travsersal [1, 2, 3, 4, N, N, 5]
+ * 2. In-order Travsersal (Left, Root, Right)[4, 2, N, 1, N, 3, 5]
+ * 3. Pre-order Travsersal (Root, Left, Right)[1, 2, 4, N, 3, N, 5]
+ * 4. Post-order Travsersal (Left, Right, Root)[4, N, 2, N, 5, 3, 1]
+ */
+```
 1. Pre-Order Traversal
 ```C++
 // Root -> LeftNode -> RightNode
