@@ -63,8 +63,10 @@ void LevelOrderTraversal(Node* root){
    }
 }
 ```
-
-1. Pre-Order Traversal
+2. In-order Traversal
+```C++
+```
+2. Pre-Order Traversal
 ```C++
 // Root -> LeftNode -> RightNode
 void PreOrder(Node* node, vector<int>& list){
