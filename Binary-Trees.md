@@ -9,16 +9,16 @@ Binary Tree is a tree structure with only two children (branches).
 
 class Node{
 private: 
-    Node(double data_)
+    Node(int data_)
 
    ~Node{ // destructor
        delete this;
     } 
 
 public: 
-   double data;
-   Node* leftNode;
-   Node* rightNode;
+   int data_;
+   Node* left_node_;
+   Node* right_node_;
 }
 ```
 
@@ -38,6 +38,32 @@ public:
  * 4. Post-order Travsersal (Left, Right, Root)[4, N, 2, N, 5, 3, 1]
  */
 ```
+1. Level Order traversal
+```C++
+void LevelOrderTraversal(Node* root){
+   if (!root) {
+      return;
+   }
+   std::queue<Node*> list;
+   list.push(root);
+   while (!list.empty()){
+      Node* current = list.front();
+      list.pop();
+
+      if(current->left_node_){
+         // Do something on left node
+         std::cout << " L: " << current->left_node_->data;
+         list.push(current->left_node_);
+      }
+      if(current->right_node_){
+         // Do something on right node
+         std::cout << " R: " << current->right_node_->data;
+         list.push(current->right_node_);
+      }
+   }
+}
+```
+
 1. Pre-Order Traversal
 ```C++
 // Root -> LeftNode -> RightNode
