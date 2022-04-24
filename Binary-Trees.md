@@ -86,6 +86,23 @@ void PreOrder(Node* node, vector<int>& list){
 2. Post-Order Traversal
 ```C++
 // LeftNode -> RightNode -> Root
+std::vector<TreeNode*> postorderTraversal(TreeNode* root) {
+    vector<TreeNode*> postOrder;
+    if (root == NULL)
+        return postOrder;
+    stack<TreeNode*> stack;
+    stack.push(root);
+    while(!stack.empty()) {
+        TreeNode* curr = stack.top();
+        stack.pop();
+        postOrder.insert(postOrder.begin(), curr);
+        if (curr->left != NULL)
+            stack.push(curr->left);
+        if (curr->right != NULL)
+            stack.push(curr->right);
+    }
+    return postOrder;
+}
 ```
 
 3. In-Order Traversal
