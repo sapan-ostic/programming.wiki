@@ -4,9 +4,10 @@ STL provides standard library for most useful entities in c++. The main componen
 3. **Iterators**: access elements inside containers
 
 ### Types of containers: 
-1. **Sequence containers**: array, vector, list, forward_list, deque
-2. **Associative containers**: set, multi set, map, multi map
-3. **Container Adapters**: stack, queue, priority queue
+1. **Sequence containers**: `array`, `vector`, `list`, `forward_list`, `deque`
+2. **Associative containers**: `set` (and multiset), `map`(and multimap)
+3. **Unordered Associative containers**: `unordered_set` (and unordered_multiset), `unordered_map`(and unordered_multimap)
+4. **Container Adapters**: stack, queue, priority queue
 
 Note: Adapters dont support the STL algorithms
 
